@@ -1,7 +1,7 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-11-26 09:06",
- "count": 162,
+ "updated": "2026-12-04 15:48",
+ "count": 163,
  "items": [
   {
    "date": "2026-11-24",
@@ -1049,6 +1049,20 @@
    "rawSource": "서울컬처",
    "tags": [
     "서울컬처"
+   ]
+  },
+  {
+   "date": "2026-09-24",
+   "title": "안방엔 이승철, 공연장엔 인순이…추석 음악 한 상",
+   "source": "서울신문",
+   "sourceSite": "https://m.go.seoul.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHUDdEdUpqekdwZXBNYzZhajIzVkdfOE00NjNYVVZHTHlCaTJOa1NFQnVfSXFfNXdPSVVlTXFkTXJ2bTk2cDBxLU50RExSMFAzdFVySkFlUnZkazkxWjVka0FlY1RZNUhhVnpYRlZR?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "안방엔 이승철, 공연장엔 인순이…추석 음악 한 상 - 서울Pn",
+   "rawSource": "서울Pn",
+   "tags": [
+    "서울Pn"
    ]
   },
   {
