@@ -1,7 +1,7 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-04 15:48",
- "count": 163,
+ "updated": "2026-12-05 09:47",
+ "count": 164,
  "items": [
   {
    "date": "2026-11-24",
@@ -576,6 +576,19 @@
    "rawTitle": "인순이·백지영→이은미…어깨동무 연예인 봉사단, 무료 자선콘서트 개최 - 파이낸셜포스트",
    "tags": [
     "파이낸셜포스트"
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "title": "인순이·백지영도 뜬다…어깨동무 연예인 봉사단, 시흥서 무료 자선콘서트",
+   "source": "톱스타뉴스",
+   "sourceSite": "https://article.topstarnews.net",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EXzFPcFMwNnlMUkFwdjFlRzRuS2tsWk1ieFRNd1FvVzYxVG1Pa0pZZE5QQVd5N2g0MGoyTDBDd0dobWZlT3hmTkhVS0NVVk00Q0hKWC1UTTNLMThOT25Lb3ducG51Yl9xdkdvVlJPLUZpN0wyQmxr?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "인순이·백지영도 뜬다…어깨동무 연예인 봉사단, 시흥서 무료 자선콘서트 - 톱스타뉴스",
+   "tags": [
+    "톱스타뉴스"
    ]
   },
   {
