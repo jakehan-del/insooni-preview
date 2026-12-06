@@ -1,8 +1,34 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-06 22:07",
- "count": 165,
+ "updated": "2026-12-07 06:43",
+ "count": 167,
  "items": [
+  {
+   "date": "2026-12-07",
+   "title": "인순이 ‘손녀’ 할머니 됩니다, 명문대 출신 딸 감동적 D라인 공개…내년 출산 예정",
+   "source": "뉴스엔",
+   "sourceSite": "https://m.newsen.com",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwUlYwdkZsOUlhRW5YWkFGSWVBV3dPZWhzTXg2YU4zVmJSZEFvVUtUUFp6N2tLbDM4UkdHNkVwbV9hakZqZjB0VUFsZ01ZdG9tVklkUC1CVUJxUjBrX0dNelhybmxiTEY5?oc=5",
+   "type": "보도",
+   "auto": true,
+   "rawTitle": "인순이 ‘손녀’ 할머니 됩니다, 명문대 출신 딸 감동적 D라인 공개…내년 출산 예정 - 뉴스엔",
+   "tags": [
+    "뉴스엔"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "title": "김종서, 신곡 챌린지에 인순이·황치열·테이·HYNN 등 동참 \"특별한 감동\"",
+   "source": "조이뉴스24",
+   "sourceSite": "https://mobile.joynews24.com",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE92S3Q5SGhEOEtFZGk4SE5LLTJNck8xbm9abmVxa3kxaDRvRDQtZzN6SVhqQm9IQ19GUm51WXBPWF9CRHJhdjQ1czRIZGk3bXc?oc=5",
+   "type": "보도",
+   "auto": true,
+   "rawTitle": "김종서, 신곡 챌린지에 인순이·황치열·테이·HYNN 등 동참 \"특별한 감동\" - 조이뉴스24",
+   "tags": [
+    "조이뉴스24"
+   ]
+  },
   {
    "date": "2026-11-24",
    "title": "국경없는의사회, 영양실조 아동 위한 ‘후원의 밤’ 개최…인순이 나눔 공연으로 뜻 모아",
