@@ -1,7 +1,7 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-10 16:29",
- "count": 177,
+ "updated": "2026-12-12 02:54",
+ "count": 179,
  "items": [
   {
    "date": "2026-12-10",
@@ -115,6 +115,32 @@
    "rawTitle": "‘2026 KBS 연예대상’ 인순이·성시경·박서진·딘딘·리센느, 40주년 축하 무대 오른다! - 시사투데이",
    "tags": [
     "시사투데이"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "인순이·성시경→리센느…‘KBS 연예대상’ 축하 무대 오른다",
+   "source": "미디어펜",
+   "sourceSite": "https://www.mediapen.com",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oRmsyOUNrSTdjbGRNNFFuS01jZFZndmFvMTBVYUFURnIxWVljci12Y0Jla3NaaHF4ZUFHVGVtU1NQWTBuU0ZUN01tRUxzV2UydHYxd9IBWEFVX3lxTE1TbDZLaGxGUXlucm8tNnl4UmJoejZEMjR2em9mS3JNU0FRdG1TbVJ3WVAzWDNfUlVpbkhfOWlXSU9kRUlCU1RHcFdmQTlYRUxMM2UwVUdNWWQ?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "인순이·성시경→리센느…‘KBS 연예대상’ 축하 무대 오른다 - 미디어펜",
+   "tags": [
+    "미디어펜"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대",
+   "source": "브레이크뉴스",
+   "sourceSite": "https://www.breaknews.com",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QaUw5YUxrTHVkWFY2U1VxQ2xMdVVRbTdLTzA3U2hzY2UyZTNJeDJjcWpEZmlmR19wN3MzamNZLVFjbE1PbWo2dQ?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 - 브레이크뉴스",
+   "tags": [
+    "브레이크뉴스"
    ]
   },
   {
