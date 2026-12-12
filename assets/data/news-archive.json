@@ -1,7 +1,7 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-12 02:54",
- "count": 179,
+ "updated": "2026-12-12 18:18",
+ "count": 180,
  "items": [
   {
    "date": "2026-12-10",
@@ -1344,6 +1344,19 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PSVZrNjJyV0N4UVhqS0xxWE5sXzZ5ZGcteVRDVkhialJyVTk3aUQ0VXJFVjBtM3BGWjJmeGJMdU9lSFAxM1FZUkxtNlMzd1Fqbk9aVEQwMklmWUg3QjJRMmNmSTdGZkNPSzIzR241cW8?oc=5",
    "type": "공연",
    "auto": true
+  },
+  {
+   "date": "2026-09-21",
+   "title": "가수 인순이, 외동딸 임신 소식에 할머니 된다…2027년 출산 예정",
+   "source": "한국사회복지저널",
+   "sourceSite": "https://www.ksw-news.com",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95bG93aFpLZG5Ic3A0UWVnbGRXckJkQmR2aHZaeGMta1RqN3ktcHFOZkwyeHVyZGRrOHpJS2RQaTVrWk9WQ3dSU3hkdkpnUGpRQmlFcEYwbncyc1N6MWlLU29MamJsOGtnTDRFaA?oc=5",
+   "type": "보도",
+   "auto": true,
+   "rawTitle": "가수 인순이, 외동딸 임신 소식에 할머니 된다…2027년 출산 예정 - 한국사회복지저널",
+   "tags": [
+    "한국사회복지저널"
+   ]
   },
   {
    "date": "2026-09-21",
