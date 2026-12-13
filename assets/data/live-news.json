@@ -1,23 +1,29 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-12 18:18",
+ "updated": "2026-12-13 10:55",
  "items": [
   {
-   "date": "2026-12-10",
+   "date": "2026-12-12",
    "first": "2026-12-10",
    "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
    "source": "스타데일리뉴스",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5",
    "type": "공연",
    "auto": true,
-   "count": 9,
+   "count": 10,
    "articles": [
     {
      "date": "2026-12-10",
      "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
      "source": "스타데일리뉴스",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "'KBS연예대상' 40주년 축하무대... 인순이·성시경·박서진·딘딘·리센느",
+     "source": "KBS",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MUkZmQnptc2JHS1d0SWdFRHYxU2hvaXBHU0R1QUlGSndmUjBuM3RNd3pydkpCNTBzNnQ3MVRWTC1YN09rZHlLamFuZ3o4NnM0YUNmc2p4RHl0cDZ6Q3c?oc=5"
     },
     {
      "date": "2026-12-10",

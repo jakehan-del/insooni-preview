@@ -1,8 +1,22 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-12 18:18",
- "count": 180,
+ "updated": "2026-12-13 10:55",
+ "count": 181,
  "items": [
+  {
+   "date": "2026-12-12",
+   "title": "'KBS연예대상' 40주년 축하무대... 인순이·성시경·박서진·딘딘·리센느",
+   "source": "KBS",
+   "sourceSite": "https://kstar.kbs.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MUkZmQnptc2JHS1d0SWdFRHYxU2hvaXBHU0R1QUlGSndmUjBuM3RNd3pydkpCNTBzNnQ3MVRWTC1YN09rZHlLamFuZ3o4NnM0YUNmc2p4RHl0cDZ6Q3c?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "'KBS연예대상' 40주년 축하무대... 인순이·성시경·박서진·딘딘·리센느 - KBS연예",
+   "rawSource": "KBS연예",
+   "tags": [
+    "KBS연예"
+   ]
+  },
   {
    "date": "2026-12-10",
    "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 축하 무대",
