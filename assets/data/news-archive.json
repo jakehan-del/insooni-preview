@@ -1,8 +1,21 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-13 10:55",
- "count": 181,
+ "updated": "2026-12-14 15:15",
+ "count": 182,
  "items": [
+  {
+   "date": "2026-12-14",
+   "title": "‘40주년’ KBS 연예대상, 신동엽·성시경·나연 티저 공개..인순이·리센느 축하 무대",
+   "source": "브레이크뉴스",
+   "sourceSite": "http://www.breaknews.com",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BblI2TjU4ajdsTUpWc2pFX2dPZHFGQlNHQThfRGJ0c0JDTzlaTkg0emJDZVI3T3pkdXN5YmNyajVVRG5QQ2pv?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "‘40주년’ KBS 연예대상, 신동엽·성시경·나연 티저 공개..인순이·리센느 축하 무대 - 브레이크뉴스",
+   "tags": [
+    "브레이크뉴스"
+   ]
+  },
   {
    "date": "2026-12-12",
    "title": "'KBS연예대상' 40주년 축하무대... 인순이·성시경·박서진·딘딘·리센느",
