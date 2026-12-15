@@ -1,7 +1,7 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-14 15:15",
+ "updated": "2026-12-15 13:49",
  "items": [
   {
    "date": "2026-12-14",
@@ -11,7 +11,7 @@
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtZno4TVFlMktsZlNQZkRXMEJreHozQUotdXVKMTlvLUJubEtMTkhxUGt4cG15azlxOXdZOUdjdTY2QQ?oc=5",
    "type": "공연",
    "auto": true,
-   "count": 11,
+   "count": 12,
    "articles": [
     {
      "date": "2026-12-10",
@@ -27,6 +27,12 @@
      "title": "‘40주년’ KBS 연예대상, 신동엽·성시경·나연 티저 공개..인순이·리센느 축하 무대",
      "source": "브레이크뉴스",
      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BblI2TjU4ajdsTUpWc2pFX2dPZHFGQlNHQThfRGJ0c0JDTzlaTkg0emJDZVI3T3pkdXN5YmNyajVVRG5QQ2pv?oc=5"
+    },
+    {
+     "date": "2026-12-14",
+     "title": "인순이·박서진 등 KBS 연예대상 축하무대 예고…26일 여의도서",
+     "source": "한국가요예술방송원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Pa2xiVmc1R0tGYmVoT2FjeDgwVDlnMzJSZVZXUi1WX2ZWUzQ0N1Exb1FtQldRUUdWZG9rbHhkRmlQc3REZ1B1NWZITFBFZHJrNXRjNmhFMVRmckcwNEIxUHNHcw?oc=5"
     },
     {
      "date": "2026-12-12",

@@ -1,8 +1,21 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-14 15:15",
- "count": 182,
+ "updated": "2026-12-15 13:49",
+ "count": 183,
  "items": [
+  {
+   "date": "2026-12-14",
+   "title": "인순이·박서진 등 KBS 연예대상 축하무대 예고…26일 여의도서",
+   "source": "한국가요예술방송원",
+   "sourceSite": "https://www.kpab.net",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Pa2xiVmc1R0tGYmVoT2FjeDgwVDlnMzJSZVZXUi1WX2ZWUzQ0N1Exb1FtQldRUUdWZG9rbHhkRmlQc3REZ1B1NWZITFBFZHJrNXRjNmhFMVRmckcwNEIxUHNHcw?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "인순이·박서진 등 KBS 연예대상 축하무대 예고…26일 여의도서 - 한국가요예술방송원",
+   "tags": [
+    "한국가요예술방송원"
+   ]
+  },
   {
    "date": "2026-12-14",
    "title": "‘40주년’ KBS 연예대상, 신동엽·성시경·나연 티저 공개..인순이·리센느 축하 무대",
