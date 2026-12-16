@@ -1,7 +1,7 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-16 11:08",
- "count": 184,
+ "updated": "2026-12-17 00:14",
+ "count": 185,
  "items": [
   {
    "date": "2026-12-14",
@@ -67,6 +67,19 @@
    "rawTitle": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다 - 스타데일리뉴스",
    "tags": [
     "스타데일리뉴스"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "인순이·성시경, KBS 연예대상 40주년 축하무대",
+   "source": "톱스타뉴스",
+   "sourceSite": "https://www.topstarnews.net",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hS240WE1Hc0dDS1M1TVhhTW02OUd0S05OSzE4Rmc1dmpZV2lTV2dtd3QxMk1NcUlHXzlVbHFuY0o4enlQZmxnWnh2WF9UR0Q1MFpUeFVOZUJYVkN4OWJMRUZ3NWdhRHdvT0ZXS0dJZy1vZw?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "인순이·성시경, KBS 연예대상 40주년 축하무대 - 톱스타뉴스",
+   "tags": [
+    "톱스타뉴스"
    ]
   },
   {
