@@ -1,7 +1,7 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-15 13:49",
- "count": 183,
+ "updated": "2026-12-16 11:08",
+ "count": 184,
  "items": [
   {
    "date": "2026-12-14",
@@ -574,6 +574,19 @@
    "rawTitle": "인순이·청소년 오케스트라·다문화 합창단, 부안서 거위의 꿈 함께 부른다 - 더페어",
    "tags": [
     "더페어"
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "title": "부안군 14일 '그래도 꿈은 흐른다' 콘서트…인순이 협연",
+   "source": "뉴시스",
+   "sourceSite": "https://www.newsis.com",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45bFBTTU5veFBjdzk2N0o1LTZGdGlNQ0VhOGFTcHdVb2dGa0tMNkR4d0EyemhsYkQ5djFFbm51QVg0YmFxc2ExZ3lHYU44aXhuWExNcXJFS01sQndLdC04cEZVRGROdmNLbERLYkVn0gF4QVVfeXFMUDlTQ3JieVRxV2lad3lBUXdEcEwwM2JVM3ZHSXFrWDRnZWtqR0xTLTNNemV5cW9aSk1wc2lmb0JmSF9xSXljZUtvY1BqdkJadE5FMm8xNk50SU5EbUt3S1JfenVMSFIwSmp5TEZSQTBJUWZUSW5pZHUz?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "부안군 14일 '그래도 꿈은 흐른다' 콘서트…인순이 협연 - 뉴시스",
+   "tags": [
+    "뉴시스"
    ]
   },
   {
