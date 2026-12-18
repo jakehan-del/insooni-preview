@@ -1,7 +1,7 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-18 08:28",
- "count": 186,
+ "updated": "2026-12-19 08:29",
+ "count": 187,
  "items": [
   {
    "date": "2026-12-14",
@@ -208,6 +208,19 @@
    "rawTitle": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 - 브레이크뉴스",
    "tags": [
     "브레이크뉴스"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "title": "인순이→리센느, ‘2026 KBS 연예대상’ 출격…세대 아우르는 축하 무대",
+   "source": "매일경제",
+   "sourceSite": "https://m.mk.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WcVpYZl9yZ0ZmajM4MEdHUDBzdDJyTXVfVmxFbXNUcGhkZ0wxTFNsSmN2RUJyekFISmZ5WS00cXdzZ3RZQnc?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "인순이→리센느, ‘2026 KBS 연예대상’ 출격…세대 아우르는 축하 무대 - 매일경제",
+   "tags": [
+    "매일경제"
    ]
   },
   {

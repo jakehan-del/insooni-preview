@@ -1,7 +1,7 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-18 08:28",
+ "updated": "2026-12-19 08:29",
  "items": [
   {
    "date": "2026-12-14",
@@ -74,7 +74,10 @@
      "date": "2026-12-10",
      "title": "인순이→리센느, ‘2026 KBS 연예대상’ 출격…세대 아우르는 축하 무대",
      "source": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kSkJlMFNhdDZFWUZoSkI2VVBGSUtiQUZsdllFZkFMVFREbFpVUldKV2EtemhqaWhoSGpyQVV0OFNzU3VFVk41bjdKSlNsN3E5bVBvcWFkZ3RVR2p5dFcyWXdxWi1MZw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WcVpYZl9yZ0ZmajM4MEdHUDBzdDJyTXVfVmxFbXNUcGhkZ0wxTFNsSmN2RUJyekFISmZ5WS00cXdzZ3RZQnc?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kSkJlMFNhdDZFWUZoSkI2VVBGSUtiQUZsdllFZkFMVFREbFpVUldKV2EtemhqaWhoSGpyQVV0OFNzU3VFVk41bjdKSlNsN3E5bVBvcWFkZ3RVR2p5dFcyWXdxWi1MZw?oc=5"
+     ]
     },
     {
      "date": "2026-12-10",
