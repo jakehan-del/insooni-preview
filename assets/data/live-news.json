@@ -1,7 +1,7 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-19 08:29",
+ "updated": "2026-12-20 09:38",
  "items": [
   {
    "date": "2026-12-14",
@@ -364,21 +364,22 @@
   {
    "date": "2026-11-10",
    "first": "2026-11-02",
-   "title": "인순이·청소년 오케스트라·다문화 합창단, 부안서 거위의 꿈 함께 부른다",
-   "source": "더페어",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yaWpOcXM2WmtVT1lQQmpyRmdvZ3B1NkZjeXJmV3AwUF81OUs4elhWeC03MTdGNHA3R0I5aXZzdWNzZEg1TFVkNFB2bGhQVHlwWGZYSTVLSXA4Z21kOWE1VUFPaUN1UE8wbVZUbnZlRlQ?oc=5",
+   "title": "부안군 14일 '그래도 꿈은 흐른다' 콘서트…인순이 협연",
+   "source": "뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLd0hLRExYeFk1VEI0a01xbEF0V0ZJeEJaNEtva1NRWDh3ZmVQaDZaTHFhNF94U1h2MlZDd2hGM2owN1QycHhyRU9TUE84aWpya0pMQVpqcHdQWldwdUpnWdIBeEFVX3lxTFA5U0NyYnlUcVdpWnd5QVF3RHBMMDNiVTN2R0lxa1g0Z2VrakdMUy0zTXpleXFvWkpNcHNpZm9CZkhfcUl5Y2VLb2NQanZCWnRORTJvMTZOdElORG1Ld0tSX3p1TEhSMEpqeUxGUkEwSVFmVEluaWR1Mw?oc=5",
    "type": "공연",
    "auto": true,
-   "count": 8,
+   "count": 9,
    "articles": [
     {
      "date": "2026-11-04",
-     "title": "인순이·청소년 오케스트라·다문화 합창단, 부안서 거위의 꿈 함께 부른다",
-     "source": "더페어",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yaWpOcXM2WmtVT1lQQmpyRmdvZ3B1NkZjeXJmV3AwUF81OUs4elhWeC03MTdGNHA3R0I5aXZzdWNzZEg1TFVkNFB2bGhQVHlwWGZYSTVLSXA4Z21kOWE1VUFPaUN1UE8wbVZUbnZlRlQ?oc=5",
+     "title": "부안군 14일 '그래도 꿈은 흐른다' 콘서트…인순이 협연",
+     "source": "뉴시스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLd0hLRExYeFk1VEI0a01xbEF0V0ZJeEJaNEtva1NRWDh3ZmVQaDZaTHFhNF94U1h2MlZDd2hGM2owN1QycHhyRU9TUE84aWpya0pMQVpqcHdQWldwdUpnWdIBeEFVX3lxTFA5U0NyYnlUcVdpWnd5QVF3RHBMMDNiVTN2R0lxa1g0Z2VrakdMUy0zTXpleXFvWkpNcHNpZm9CZkhfcUl5Y2VLb2NQanZCWnRORTJvMTZOdElORG1Ld0tSX3p1TEhSMEpqeUxGUkEwSVFmVEluaWR1Mw?oc=5",
      "alt": [
-      "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yaWpOcXM2WmtVT1lQQmpyRmdvZ3B1NkZjeXJmV3AwUF81OUs4elhWeC03MTdGNHA3R0I5aXZzdWNzZEg1TFVkNFB2bGhQVHlwWGZYSTVLSXA4Z21kOWE1VUFPaUN1UE8wbVZUbnZlRlTSAXRBVV95cUxOTUVSMlhJczFEWU5EQldxcFh2b1ZySjRtSHpnSUlqejRSTFluWERQZW1uQUEtQmNfM3NwenhxVGYxVWwtRk1GdlJTS1BwREt3OEVwY2ZqVzFPZURzNDdxTjNsczE2M1ZtSE8zZmxnREstYmJfcg?oc=5",
-      "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NRVIyWElzMURZTkRCV3FwWHZvVnJKNG1IemdJSWp6NFJMWW5YRFBlbW5BQS1CY18zc3B6eHFUZjFVbC1GTUZ2UlNLUHBES3c4RXBjZmpXMU9lRHM0N3FOM2xzMTYzVm1ITzNmbGdESy1iYl9y0gF0QVVfeXFMTk1FUjJYSXMxRFlOREJXcXBYdm9Wcko0bUh6Z0lJano0UkxZblhEUGVtbkFBLUJjXzNzcHp4cVRmMVVsLUZNRnZSU0tQcERLdzhFcGNmalcxT2VEczQ3cU4zbHMxNjNWbUhPM2ZsZ0RLLWJiX3I?oc=5"
+      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xMnB3RUJNQzBZdXFlRkdRWVZabHZJdi1KSk9jbjJYYm9PTWZxdnFMdTlpYTd5VjZMSUVOZV85VlZ3VEF5bGJOSTdJekxiREctbFhpZExxamlJVU1jNE5nTFZn?oc=5",
+      "https://news.google.com/rss/articles/CBMibkFVX3lxTE45bFBTTU5veFBjdzk2N0o1LTZGdGlNQ0VhOGFTcHdVb2dGa0tMNkR4d0EyemhsYkQ5djFFbm51QVg0YmFxc2ExZ3lHYU44aXhuWExNcXJFS01sQndLdC04cEZVRGROdmNLbERLYkVn0gF4QVVfeXFMUDlTQ3JieVRxV2lad3lBUXdEcEwwM2JVM3ZHSXFrWDRnZWtqR0xTLTNNemV5cW9aSk1wc2lmb0JmSF9xSXljZUtvY1BqdkJadE5FMm8xNk50SU5EbUt3S1JfenVMSFIwSmp5TEZSQTBJUWZUSW5pZHUz?oc=5",
+      "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5U0NyYnlUcVdpWnd5QVF3RHBMMDNiVTN2R0lxa1g0Z2VrakdMUy0zTXpleXFvWkpNcHNpZm9CZkhfcUl5Y2VLb2NQanZCWnRORTJvMTZOdElORG1Ld0tSX3p1TEhSMEpqeUxGUkEwSVFmVEluaWR1M9IBeEFVX3lxTFA5U0NyYnlUcVdpWnd5QVF3RHBMMDNiVTN2R0lxa1g0Z2VrakdMUy0zTXpleXFvWkpNcHNpZm9CZkhfcUl5Y2VLb2NQanZCWnRORTJvMTZOdElORG1Ld0tSX3p1TEhSMEpqeUxGUkEwSVFmVEluaWR1Mw?oc=5"
      ]
     },
     {
@@ -392,13 +393,12 @@
     },
     {
      "date": "2026-11-04",
-     "title": "부안군 14일 '그래도 꿈은 흐른다' 콘서트…인순이 협연",
-     "source": "뉴시스",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLd0hLRExYeFk1VEI0a01xbEF0V0ZJeEJaNEtva1NRWDh3ZmVQaDZaTHFhNF94U1h2MlZDd2hGM2owN1QycHhyRU9TUE84aWpya0pMQVpqcHdQWldwdUpnWdIBeEFVX3lxTFA5U0NyYnlUcVdpWnd5QVF3RHBMMDNiVTN2R0lxa1g0Z2VrakdMUy0zTXpleXFvWkpNcHNpZm9CZkhfcUl5Y2VLb2NQanZCWnRORTJvMTZOdElORG1Ld0tSX3p1TEhSMEpqeUxGUkEwSVFmVEluaWR1Mw?oc=5",
+     "title": "인순이·청소년 오케스트라·다문화 합창단, 부안서 거위의 꿈 함께 부른다",
+     "source": "더페어",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yaWpOcXM2WmtVT1lQQmpyRmdvZ3B1NkZjeXJmV3AwUF81OUs4elhWeC03MTdGNHA3R0I5aXZzdWNzZEg1TFVkNFB2bGhQVHlwWGZYSTVLSXA4Z21kOWE1VUFPaUN1UE8wbVZUbnZlRlQ?oc=5",
      "alt": [
-      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xMnB3RUJNQzBZdXFlRkdRWVZabHZJdi1KSk9jbjJYYm9PTWZxdnFMdTlpYTd5VjZMSUVOZV85VlZ3VEF5bGJOSTdJekxiREctbFhpZExxamlJVU1jNE5nTFZn?oc=5",
-      "https://news.google.com/rss/articles/CBMibkFVX3lxTE45bFBTTU5veFBjdzk2N0o1LTZGdGlNQ0VhOGFTcHdVb2dGa0tMNkR4d0EyemhsYkQ5djFFbm51QVg0YmFxc2ExZ3lHYU44aXhuWExNcXJFS01sQndLdC04cEZVRGROdmNLbERLYkVn0gF4QVVfeXFMUDlTQ3JieVRxV2lad3lBUXdEcEwwM2JVM3ZHSXFrWDRnZWtqR0xTLTNNemV5cW9aSk1wc2lmb0JmSF9xSXljZUtvY1BqdkJadE5FMm8xNk50SU5EbUt3S1JfenVMSFIwSmp5TEZSQTBJUWZUSW5pZHUz?oc=5",
-      "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5U0NyYnlUcVdpWnd5QVF3RHBMMDNiVTN2R0lxa1g0Z2VrakdMUy0zTXpleXFvWkpNcHNpZm9CZkhfcUl5Y2VLb2NQanZCWnRORTJvMTZOdElORG1Ld0tSX3p1TEhSMEpqeUxGUkEwSVFmVEluaWR1M9IBeEFVX3lxTFA5U0NyYnlUcVdpWnd5QVF3RHBMMDNiVTN2R0lxa1g0Z2VrakdMUy0zTXpleXFvWkpNcHNpZm9CZkhfcUl5Y2VLb2NQanZCWnRORTJvMTZOdElORG1Ld0tSX3p1TEhSMEpqeUxGUkEwSVFmVEluaWR1Mw?oc=5"
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yaWpOcXM2WmtVT1lQQmpyRmdvZ3B1NkZjeXJmV3AwUF81OUs4elhWeC03MTdGNHA3R0I5aXZzdWNzZEg1TFVkNFB2bGhQVHlwWGZYSTVLSXA4Z21kOWE1VUFPaUN1UE8wbVZUbnZlRlTSAXRBVV95cUxOTUVSMlhJczFEWU5EQldxcFh2b1ZySjRtSHpnSUlqejRSTFluWERQZW1uQUEtQmNfM3NwenhxVGYxVWwtRk1GdlJTS1BwREt3OEVwY2ZqVzFPZURzNDdxTjNsczE2M1ZtSE8zZmxnREstYmJfcg?oc=5",
+      "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NRVIyWElzMURZTkRCV3FwWHZvVnJKNG1IemdJSWp6NFJMWW5YRFBlbW5BQS1CY18zc3B6eHFUZjFVbC1GTUZ2UlNLUHBES3c4RXBjZmpXMU9lRHM0N3FOM2xzMTYzVm1ITzNmbGdESy1iYl9y0gF0QVVfeXFMTk1FUjJYSXMxRFlOREJXcXBYdm9Wcko0bUh6Z0lJano0UkxZblhEUGVtbkFBLUJjXzNzcHp4cVRmMVVsLUZNRnZSU0tQcERLdzhFcGNmalcxT2VEczQ3cU4zbHMxNjNWbUhPM2ZsZ0RLLWJiX3I?oc=5"
      ]
     },
     {
@@ -406,6 +406,12 @@
      "title": "인순이와 부안 청소년·군민 오케스트라 한 무대…14일 희망의 음악회",
      "source": "더펜뉴스",
      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YZ1ltWnpiZ2ZEc3p5OEdhbjZ6Z0xQVUZGVkxVbUo3Y2ZSNlVmS0IxRlFBeE5IS1BfYTNpSjBfTWh6T05DWVVaVkVkZE5idl9ERVJHMXQtYUdDMWNqUzhpeThMaw?oc=5"
+    },
+    {
+     "date": "2026-11-04",
+     "title": "부안군 14일 '그래도 꿈은 흐른다' 콘서트…인순이 협연",
+     "source": "파이낸셜뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56cFN3QjY0aWRUTVlJRnp3aXc0eE9idnRBQkJONkU0U2E4My1Ga0d6TVE4Qm9tRnpEUEVvMUlGYU94aVBiYWlZUU54RkZHRkdUV0RaOVFzeUdIZw?oc=5"
     },
     {
      "date": "2026-11-04",

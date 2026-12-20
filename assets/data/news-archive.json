@@ -1,7 +1,7 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-19 08:29",
- "count": 187,
+ "updated": "2026-12-20 09:38",
+ "count": 188,
  "items": [
   {
    "date": "2026-12-14",
@@ -692,6 +692,19 @@
    "rawTitle": "인순이와 부안 청소년·군민 오케스트라 한 무대…14일 희망의 음악회 - 더펜뉴스",
    "tags": [
     "더펜뉴스"
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "title": "부안군 14일 '그래도 꿈은 흐른다' 콘서트…인순이 협연",
+   "source": "파이낸셜뉴스",
+   "sourceSite": "https://www.fnnews.com",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56cFN3QjY0aWRUTVlJRnp3aXc0eE9idnRBQkJONkU0U2E4My1Ga0d6TVE4Qm9tRnpEUEVvMUlGYU94aVBiYWlZUU54RkZHRkdUV0RaOVFzeUdIZw?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "부안군 14일 '그래도 꿈은 흐른다' 콘서트…인순이 협연 - 파이낸셜뉴스",
+   "tags": [
+    "파이낸셜뉴스"
    ]
   },
   {
