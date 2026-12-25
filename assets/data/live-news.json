@@ -1,8 +1,26 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-25 22:27",
+ "updated": "2026-12-26 04:40",
  "items": [
+  {
+   "date": "2026-12-25",
+   "first": "2026-12-25",
+   "title": "인순이 - 친구여",
+   "source": "KBS",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNazNMbUZuaXVISTFjMTQyN1FHeFR6VG1lVjFTT1BxclBVY1MzRnRxc0w0RWhBVWhIUkI4bkpCSmZyM3lfUGJFa1NRQ1lnU3BzV0RXU1g1X2tYMDFmS2YwR0dxQnNITXNlNFNpdU56VjJBN2FtUFdjcUF5d2N0bXd5ekQ5MHRhU25rU3g2SzZxbnFBaFlWYVZGN1ZsbG5nTzVSUUN0NkY4ZmpqTGdlWjdTUDZ4cXZDTXFmd0R5TF9wZ19tRTdERWM2d0JaT2hhNlh4V0tzWktxS0pNRDV2eFdoSGdpekEwNFFOV2NMUzVibXk0QWY0MDRjT1FUdUlULVRIZGxjR2JlclNTVFQ2Qk5wTGltemtQUUthTzNTaTc0dGMwOWVHRHFkWVpfMVZqVzFWbVBpVkhfVVlicmhQM3VJbnd3?oc=5",
+   "type": "보도",
+   "auto": true,
+   "count": 1,
+   "articles": [
+    {
+     "date": "2026-12-25",
+     "title": "인순이 - 친구여",
+     "source": "KBS",
+     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNazNMbUZuaXVISTFjMTQyN1FHeFR6VG1lVjFTT1BxclBVY1MzRnRxc0w0RWhBVWhIUkI4bkpCSmZyM3lfUGJFa1NRQ1lnU3BzV0RXU1g1X2tYMDFmS2YwR0dxQnNITXNlNFNpdU56VjJBN2FtUFdjcUF5d2N0bXd5ekQ5MHRhU25rU3g2SzZxbnFBaFlWYVZGN1ZsbG5nTzVSUUN0NkY4ZmpqTGdlWjdTUDZ4cXZDTXFmd0R5TF9wZ19tRTdERWM2d0JaT2hhNlh4V0tzWktxS0pNRDV2eFdoSGdpekEwNFFOV2NMUzVibXk0QWY0MDRjT1FUdUlULVRIZGxjR2JlclNTVFQ2Qk5wTGltemtQUUthTzNTaTc0dGMwOWVHRHFkWVpfMVZqVzFWbVBpVkhfVVlicmhQM3VJbnd3?oc=5"
+    }
+   ]
+  },
   {
    "date": "2026-12-19",
    "first": "2026-12-19",

@@ -1,8 +1,23 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-25 22:27",
- "count": 189,
+ "updated": "2026-12-26 04:40",
+ "count": 190,
  "items": [
+  {
+   "date": "2026-12-25",
+   "title": "인순이 - 친구여",
+   "source": "KBS",
+   "sourceSite": "https://www.kbs.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNazNMbUZuaXVISTFjMTQyN1FHeFR6VG1lVjFTT1BxclBVY1MzRnRxc0w0RWhBVWhIUkI4bkpCSmZyM3lfUGJFa1NRQ1lnU3BzV0RXU1g1X2tYMDFmS2YwR0dxQnNITXNlNFNpdU56VjJBN2FtUFdjcUF5d2N0bXd5ekQ5MHRhU25rU3g2SzZxbnFBaFlWYVZGN1ZsbG5nTzVSUUN0NkY4ZmpqTGdlWjdTUDZ4cXZDTXFmd0R5TF9wZ19tRTdERWM2d0JaT2hhNlh4V0tzWktxS0pNRDV2eFdoSGdpekEwNFFOV2NMUzVibXk0QWY0MDRjT1FUdUlULVRIZGxjR2JlclNTVFQ2Qk5wTGltemtQUUthTzNTaTc0dGMwOWVHRHFkWVpfMVZqVzFWbVBpVkhfVVlicmhQM3VJbnd3?oc=5",
+   "type": "보도",
+   "auto": true,
+   "rawTitle": "인순이 - 친구여 | KBS 261225 방송 - 대한민국 대표 공영미디어 KBS",
+   "rawSource": "대한민국 대표 공영미디어 KBS",
+   "tags": [
+    "대한민국 대표 공영미디어 KBS",
+    "KBS 261225 방송"
+   ]
+  },
   {
    "date": "2026-12-19",
    "title": "인순이, 예술실연자대상 대중가수 부문 수상｜퍼가기",
