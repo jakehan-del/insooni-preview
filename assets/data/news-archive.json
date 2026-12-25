@@ -1,8 +1,22 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-20 09:38",
- "count": 188,
+ "updated": "2026-12-25 22:27",
+ "count": 189,
  "items": [
+  {
+   "date": "2026-12-19",
+   "title": "인순이, 예술실연자대상 대중가수 부문 수상｜퍼가기",
+   "source": "동아일보",
+   "sourceSite": "https://www.donga.com",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lV3oxRVh2dVQ0cGxMU3ZkUTRrUHNOc3cwN2UyUnhKQzAxbUpNV25PU2xJV3pfaWFraDMxcVRDVzh5eFhSQlExclR1b3VVUUNTMjd3VnJ6RlhhcGttTkVBdWN3cUpVMXVwckV1T1ZtRXJ0XzZySnhLYXZ5MW9uZw?oc=5",
+   "type": "보도",
+   "auto": true,
+   "rawTitle": "[연예]인순이, 예술실연자대상 대중가수 부문 수상｜퍼가기 - 동아일보",
+   "tags": [
+    "동아일보",
+    "연예"
+   ]
+  },
   {
    "date": "2026-12-14",
    "title": "인순이·박서진 등 KBS 연예대상 축하무대 예고…26일 여의도서",

@@ -1,8 +1,26 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-20 09:38",
+ "updated": "2026-12-25 22:27",
  "items": [
+  {
+   "date": "2026-12-19",
+   "first": "2026-12-19",
+   "title": "인순이, 예술실연자대상 대중가수 부문 수상｜퍼가기",
+   "source": "동아일보",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lV3oxRVh2dVQ0cGxMU3ZkUTRrUHNOc3cwN2UyUnhKQzAxbUpNV25PU2xJV3pfaWFraDMxcVRDVzh5eFhSQlExclR1b3VVUUNTMjd3VnJ6RlhhcGttTkVBdWN3cUpVMXVwckV1T1ZtRXJ0XzZySnhLYXZ5MW9uZw?oc=5",
+   "type": "보도",
+   "auto": true,
+   "count": 1,
+   "articles": [
+    {
+     "date": "2026-12-19",
+     "title": "인순이, 예술실연자대상 대중가수 부문 수상｜퍼가기",
+     "source": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lV3oxRVh2dVQ0cGxMU3ZkUTRrUHNOc3cwN2UyUnhKQzAxbUpNV25PU2xJV3pfaWFraDMxcVRDVzh5eFhSQlExclR1b3VVUUNTMjd3VnJ6RlhhcGttTkVBdWN3cUpVMXVwckV1T1ZtRXJ0XzZySnhLYXZ5MW9uZw?oc=5"
+    }
+   ]
+  },
   {
    "date": "2026-12-14",
    "first": "2026-12-10",
