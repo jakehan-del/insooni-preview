@@ -1,62 +1,131 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-26 04:40",
+ "updated": "2026-12-26 21:45",
  "items": [
   {
-   "date": "2026-12-25",
-   "first": "2026-12-25",
-   "title": "인순이 - 친구여",
-   "source": "KBS",
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNazNMbUZuaXVISTFjMTQyN1FHeFR6VG1lVjFTT1BxclBVY1MzRnRxc0w0RWhBVWhIUkI4bkpCSmZyM3lfUGJFa1NRQ1lnU3BzV0RXU1g1X2tYMDFmS2YwR0dxQnNITXNlNFNpdU56VjJBN2FtUFdjcUF5d2N0bXd5ekQ5MHRhU25rU3g2SzZxbnFBaFlWYVZGN1ZsbG5nTzVSUUN0NkY4ZmpqTGdlWjdTUDZ4cXZDTXFmd0R5TF9wZ19tRTdERWM2d0JaT2hhNlh4V0tzWktxS0pNRDV2eFdoSGdpekEwNFFOV2NMUzVibXk0QWY0MDRjT1FUdUlULVRIZGxjR2JlclNTVFQ2Qk5wTGltemtQUUthTzNTaTc0dGMwOWVHRHFkWVpfMVZqVzFWbVBpVkhfVVlicmhQM3VJbnd3?oc=5",
+   "date": "2026-12-26",
+   "first": "2026-12-26",
+   "title": "인순이, 국민 디바~",
+   "source": "뉴스엔",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53N3llZmZ1TndlZ3NlVjhiblRqVEprYTIwbXExajdVQVBfMFRVUi1TN0J1VHc3UGwyUUxCV0JpSEo3MVRuT2JDNUdzWFlSYk1FUnFDYjI1YmRRSG5vdWlKdVRfQjRnQ3dRMW1Wa3I0R3Z0RHhoMFlIa2RTcw?oc=5",
    "type": "보도",
    "auto": true,
    "count": 1,
    "articles": [
     {
-     "date": "2026-12-25",
-     "title": "인순이 - 친구여",
-     "source": "KBS",
-     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNazNMbUZuaXVISTFjMTQyN1FHeFR6VG1lVjFTT1BxclBVY1MzRnRxc0w0RWhBVWhIUkI4bkpCSmZyM3lfUGJFa1NRQ1lnU3BzV0RXU1g1X2tYMDFmS2YwR0dxQnNITXNlNFNpdU56VjJBN2FtUFdjcUF5d2N0bXd5ekQ5MHRhU25rU3g2SzZxbnFBaFlWYVZGN1ZsbG5nTzVSUUN0NkY4ZmpqTGdlWjdTUDZ4cXZDTXFmd0R5TF9wZ19tRTdERWM2d0JaT2hhNlh4V0tzWktxS0pNRDV2eFdoSGdpekEwNFFOV2NMUzVibXk0QWY0MDRjT1FUdUlULVRIZGxjR2JlclNTVFQ2Qk5wTGltemtQUUthTzNTaTc0dGMwOWVHRHFkWVpfMVZqVzFWbVBpVkhfVVlicmhQM3VJbnd3?oc=5"
+     "date": "2026-12-26",
+     "title": "인순이, 국민 디바~",
+     "source": "뉴스엔",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53N3llZmZ1TndlZ3NlVjhiblRqVEprYTIwbXExajdVQVBfMFRVUi1TN0J1VHc3UGwyUUxCV0JpSEo3MVRuT2JDNUdzWFlSYk1FUnFDYjI1YmRRSG5vdWlKdVRfQjRnQ3dRMW1Wa3I0R3Z0RHhoMFlIa2RTcw?oc=5"
     }
    ]
   },
   {
-   "date": "2026-12-19",
-   "first": "2026-12-19",
-   "title": "인순이, 예술실연자대상 대중가수 부문 수상｜퍼가기",
-   "source": "동아일보",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lV3oxRVh2dVQ0cGxMU3ZkUTRrUHNOc3cwN2UyUnhKQzAxbUpNV25PU2xJV3pfaWFraDMxcVRDVzh5eFhSQlExclR1b3VVUUNTMjd3VnJ6RlhhcGttTkVBdWN3cUpVMXVwckV1T1ZtRXJ0XzZySnhLYXZ5MW9uZw?oc=5",
+   "date": "2026-12-26",
+   "first": "2026-12-26",
+   "title": "인순이와 인터뷰하는 MC배 (KBS 연예대상)",
+   "source": "스타데일리뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16dXQ3MWtTUFZWOGlJem5GbGJNeGJIZWhOWGV5cUlJVk5KZldUeS1TMF9JZ3Y3Y2ZUV00wY0EzQTRDYWlwV2w4WVl3cHJ6d0o4VkIxSlN6c3NJaXJkQWlnd3p5Y2ZJcG1aRW04eFhMRWloSzFK?oc=5",
+   "type": "방송",
+   "auto": true,
+   "count": 1,
+   "articles": [
+    {
+     "date": "2026-12-26",
+     "title": "인순이와 인터뷰하는 MC배 (KBS 연예대상)",
+     "source": "스타데일리뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16dXQ3MWtTUFZWOGlJem5GbGJNeGJIZWhOWGV5cUlJVk5KZldUeS1TMF9JZ3Y3Y2ZUV00wY0EzQTRDYWlwV2w4WVl3cHJ6d0o4VkIxSlN6c3NJaXJkQWlnd3p5Y2ZJcG1aRW04eFhMRWloSzFK?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "first": "2026-12-26",
+   "title": "인순이, '레전드 디바'",
+   "source": "SPOTV NEWS",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55SVpuWXoxMW1ldWRxQnBDZlA2WHNNQVhHSW8zZGFHQlQtd2ZWWExTOExNUi1GSGxkMDNqNl80VVJBWl9kQTFSY1hXTHlfNFhTUnAtcmFtUGRNNW1UZVNGRHlMSWQyandiSElEcmpjQ0w?oc=5",
    "type": "보도",
    "auto": true,
    "count": 1,
    "articles": [
     {
-     "date": "2026-12-19",
-     "title": "인순이, 예술실연자대상 대중가수 부문 수상｜퍼가기",
-     "source": "동아일보",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lV3oxRVh2dVQ0cGxMU3ZkUTRrUHNOc3cwN2UyUnhKQzAxbUpNV25PU2xJV3pfaWFraDMxcVRDVzh5eFhSQlExclR1b3VVUUNTMjd3VnJ6RlhhcGttTkVBdWN3cUpVMXVwckV1T1ZtRXJ0XzZySnhLYXZ5MW9uZw?oc=5"
+     "date": "2026-12-26",
+     "title": "인순이, '레전드 디바'",
+     "source": "SPOTV NEWS",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55SVpuWXoxMW1ldWRxQnBDZlA2WHNNQVhHSW8zZGFHQlQtd2ZWWExTOExNUi1GSGxkMDNqNl80VVJBWl9kQTFSY1hXTHlfNFhTUnAtcmFtUGRNNW1UZVNGRHlMSWQyandiSElEcmpjQ0w?oc=5"
     }
    ]
   },
   {
-   "date": "2026-12-14",
-   "first": "2026-12-10",
-   "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대",
-   "source": "브레이크뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtZno4TVFlMktsZlNQZkRXMEJreHozQUotdXVKMTlvLUJubEtMTkhxUGt4cG15azlxOXdZOUdjdTY2QQ?oc=5",
+   "date": "2026-12-26",
+   "first": "2026-12-26",
+   "title": "인순이 ‘국민디바의 남다른 아우라’",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MHl6Skt1NlJ4UVo1Q284emZoWi1MRE45cFN6bndYNE9LWTVnSk54eHlRclN5OGpRVXFsSVpCVmxTUVdpeEJ3Q0hmQnE5c3VZc2MzZzl1UQ?oc=5",
+   "type": "보도",
+   "auto": true,
+   "count": 1,
+   "articles": [
+    {
+     "date": "2026-12-26",
+     "title": "인순이 ‘국민디바의 남다른 아우라’",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MHl6Skt1NlJ4UVo1Q284emZoWi1MRE45cFN6bndYNE9LWTVnSk54eHlRclN5OGpRVXFsSVpCVmxTUVdpeEJ3Q0hmQnE5c3VZc2MzZzl1UQ?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "first": "2026-12-26",
+   "title": "'KBS 연예대상' 인순이, \"축하공연 왔습니다\"",
+   "source": "entersia.net",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zcmRCbzQ2eUlqLWpTeWVXdFVCMnRlUWxOdTlwQTJhOUtVQkNJbkU2VUQ3X281M0hhZkFVeDFyZTc2YzlsQjFKdUw5dUNVSlZuVHdN?oc=5",
    "type": "공연",
    "auto": true,
-   "count": 13,
+   "count": 1,
+   "articles": [
+    {
+     "date": "2026-12-26",
+     "title": "'KBS 연예대상' 인순이, \"축하공연 왔습니다\"",
+     "source": "entersia.net",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zcmRCbzQ2eUlqLWpTeWVXdFVCMnRlUWxOdTlwQTJhOUtVQkNJbkU2VUQ3X281M0hhZkFVeDFyZTc2YzlsQjFKdUw5dUNVSlZuVHdN?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "first": "2026-12-10",
+   "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
+   "source": "스타데일리뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5",
+   "type": "공연",
+   "auto": true,
+   "count": 16,
    "articles": [
     {
      "date": "2026-12-10",
-     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대",
-     "source": "브레이크뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtZno4TVFlMktsZlNQZkRXMEJreHozQUotdXVKMTlvLUJubEtMTkhxUGt4cG15azlxOXdZOUdjdTY2QQ?oc=5",
-     "alt": [
-      "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QaUw5YUxrTHVkWFY2U1VxQ2xMdVVRbTdLTzA3U2hzY2UyZTNJeDJjcWpEZmlmR19wN3MzamNZLVFjbE1PbWo2dQ?oc=5"
-     ]
+     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
+     "source": "스타데일리뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "인순이 `40주년 KBS 연예대상 오프닝 무대를`",
+     "source": "마이데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiQzd1UmhObjFUWVFUcngzY2J2NC1CdTltbkgyN1dXVW5tazdab0NiLVNSZ2h6LVk2d1BjQUMyU0xvMkRWUG01dGpMV0tfWmJCWERmc1dOSnM3ZUZrVTVVZTBaSWd2Zw?oc=5"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "인순이, 연예대상 축하무대",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YNHZBbHhwdVRNNmFKMFQzQVhiN1lQYXhxY0ktTC1hVmFna3lXSk51WmV3UmVQZ00wWHJBTFBwLWFwbWVIZVBINUEySGxkZHVxalhV?oc=5"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "인순이 합창, KBS 연예대상 40주년 무대 오른다",
+     "source": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfTEtDQS1KWThTV2hUWmZicVpqb2tmS2tWQlhJNXAxY1ZTMDk4WXJiMnN6cUdfUXZfTEpFNm03THEtU25xbmRwRTlZaw?oc=5"
     },
     {
      "date": "2026-12-14",
@@ -123,9 +192,12 @@
     },
     {
      "date": "2026-12-10",
-     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
-     "source": "스타데일리뉴스",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5"
+     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대",
+     "source": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtZno4TVFlMktsZlNQZkRXMEJreHozQUotdXVKMTlvLUJubEtMTkhxUGt4cG15azlxOXdZOUdjdTY2QQ?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QaUw5YUxrTHVkWFY2U1VxQ2xMdVVRbTdLTzA3U2hzY2UyZTNJeDJjcWpEZmlmR19wN3MzamNZLVFjbE1PbWo2dQ?oc=5"
+     ]
     },
     {
      "date": "2026-12-10",
@@ -141,6 +213,42 @@
      "title": "인순이·성시경, KBS 연예대상 40주년 축하무대",
      "source": "톱스타뉴스",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hS240WE1Hc0dDS1M1TVhhTW02OUd0S05OSzE4Rmc1dmpZV2lTV2dtd3QxMk1NcUlHXzlVbHFuY0o4enlQZmxnWnh2WF9UR0Q1MFpUeFVOZUJYVkN4OWJMRUZ3NWdhRHdvT0ZXS0dJZy1vZw?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "first": "2026-12-25",
+   "title": "인순이 - 친구여",
+   "source": "KBS",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNazNMbUZuaXVISTFjMTQyN1FHeFR6VG1lVjFTT1BxclBVY1MzRnRxc0w0RWhBVWhIUkI4bkpCSmZyM3lfUGJFa1NRQ1lnU3BzV0RXU1g1X2tYMDFmS2YwR0dxQnNITXNlNFNpdU56VjJBN2FtUFdjcUF5d2N0bXd5ekQ5MHRhU25rU3g2SzZxbnFBaFlWYVZGN1ZsbG5nTzVSUUN0NkY4ZmpqTGdlWjdTUDZ4cXZDTXFmd0R5TF9wZ19tRTdERWM2d0JaT2hhNlh4V0tzWktxS0pNRDV2eFdoSGdpekEwNFFOV2NMUzVibXk0QWY0MDRjT1FUdUlULVRIZGxjR2JlclNTVFQ2Qk5wTGltemtQUUthTzNTaTc0dGMwOWVHRHFkWVpfMVZqVzFWbVBpVkhfVVlicmhQM3VJbnd3?oc=5",
+   "type": "보도",
+   "auto": true,
+   "count": 1,
+   "articles": [
+    {
+     "date": "2026-12-25",
+     "title": "인순이 - 친구여",
+     "source": "KBS",
+     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNazNMbUZuaXVISTFjMTQyN1FHeFR6VG1lVjFTT1BxclBVY1MzRnRxc0w0RWhBVWhIUkI4bkpCSmZyM3lfUGJFa1NRQ1lnU3BzV0RXU1g1X2tYMDFmS2YwR0dxQnNITXNlNFNpdU56VjJBN2FtUFdjcUF5d2N0bXd5ekQ5MHRhU25rU3g2SzZxbnFBaFlWYVZGN1ZsbG5nTzVSUUN0NkY4ZmpqTGdlWjdTUDZ4cXZDTXFmd0R5TF9wZ19tRTdERWM2d0JaT2hhNlh4V0tzWktxS0pNRDV2eFdoSGdpekEwNFFOV2NMUzVibXk0QWY0MDRjT1FUdUlULVRIZGxjR2JlclNTVFQ2Qk5wTGltemtQUUthTzNTaTc0dGMwOWVHRHFkWVpfMVZqVzFWbVBpVkhfVVlicmhQM3VJbnd3?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "first": "2026-12-19",
+   "title": "인순이, 예술실연자대상 대중가수 부문 수상｜퍼가기",
+   "source": "동아일보",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lV3oxRVh2dVQ0cGxMU3ZkUTRrUHNOc3cwN2UyUnhKQzAxbUpNV25PU2xJV3pfaWFraDMxcVRDVzh5eFhSQlExclR1b3VVUUNTMjd3VnJ6RlhhcGttTkVBdWN3cUpVMXVwckV1T1ZtRXJ0XzZySnhLYXZ5MW9uZw?oc=5",
+   "type": "보도",
+   "auto": true,
+   "count": 1,
+   "articles": [
+    {
+     "date": "2026-12-19",
+     "title": "인순이, 예술실연자대상 대중가수 부문 수상｜퍼가기",
+     "source": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lV3oxRVh2dVQ0cGxMU3ZkUTRrUHNOc3cwN2UyUnhKQzAxbUpNV25PU2xJV3pfaWFraDMxcVRDVzh5eFhSQlExclR1b3VVUUNTMjd3VnJ6RlhhcGttTkVBdWN3cUpVMXVwckV1T1ZtRXJ0XzZySnhLYXZ5MW9uZw?oc=5"
     }
    ]
   },

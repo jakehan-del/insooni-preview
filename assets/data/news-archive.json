@@ -1,8 +1,119 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-26 04:40",
- "count": 190,
+ "updated": "2026-12-26 21:45",
+ "count": 198,
  "items": [
+  {
+   "date": "2026-12-26",
+   "title": "인순이, 국민 디바~",
+   "source": "뉴스엔",
+   "sourceSite": "https://www.newsen.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53N3llZmZ1TndlZ3NlVjhiblRqVEprYTIwbXExajdVQVBfMFRVUi1TN0J1VHc3UGwyUUxCV0JpSEo3MVRuT2JDNUdzWFlSYk1FUnFDYjI1YmRRSG5vdWlKdVRfQjRnQ3dRMW1Wa3I0R3Z0RHhoMFlIa2RTcw?oc=5",
+   "type": "보도",
+   "auto": true,
+   "rawTitle": "인순이, 국민 디바~ [포토엔HD] - 뉴스엔",
+   "tags": [
+    "뉴스엔",
+    "포토엔HD"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "인순이와 인터뷰하는 MC배 (KBS 연예대상)",
+   "source": "스타데일리뉴스",
+   "sourceSite": "https://www.stardailynews.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16dXQ3MWtTUFZWOGlJem5GbGJNeGJIZWhOWGV5cUlJVk5KZldUeS1TMF9JZ3Y3Y2ZUV00wY0EzQTRDYWlwV2w4WVl3cHJ6d0o4VkIxSlN6c3NJaXJkQWlnd3p5Y2ZJcG1aRW04eFhMRWloSzFK?oc=5",
+   "type": "방송",
+   "auto": true,
+   "rawTitle": "[S포토] 인순이와 인터뷰하는 MC배 (KBS 연예대상) - 스타데일리뉴스",
+   "tags": [
+    "스타데일리뉴스",
+    "S포토"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "인순이, '레전드 디바'",
+   "source": "SPOTV NEWS",
+   "sourceSite": "https://www.spotvnews.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55SVpuWXoxMW1ldWRxQnBDZlA2WHNNQVhHSW8zZGFHQlQtd2ZWWExTOExNUi1GSGxkMDNqNl80VVJBWl9kQTFSY1hXTHlfNFhTUnAtcmFtUGRNNW1UZVNGRHlMSWQyandiSElEcmpjQ0w?oc=5",
+   "type": "보도",
+   "auto": true,
+   "rawTitle": "[포토S] 인순이, '레전드 디바' - SPOTV NEWS",
+   "tags": [
+    "SPOTV NEWS",
+    "포토S"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "인순이 `40주년 KBS 연예대상 오프닝 무대를`",
+   "source": "마이데일리",
+   "sourceSite": "https://www.mydaily.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiQzd1UmhObjFUWVFUcngzY2J2NC1CdTltbkgyN1dXVW5tazdab0NiLVNSZ2h6LVk2d1BjQUMyU0xvMkRWUG01dGpMV0tfWmJCWERmc1dOSnM3ZUZrVTVVZTBaSWd2Zw?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "[MD포토] 인순이 `40주년 KBS 연예대상 오프닝 무대를` - 마이데일리",
+   "tags": [
+    "마이데일리",
+    "MD포토"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "인순이 ‘국민디바의 남다른 아우라’",
+   "source": "매일경제",
+   "sourceSite": "https://www.mk.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MHl6Skt1NlJ4UVo1Q284emZoWi1MRE45cFN6bndYNE9LWTVnSk54eHlRclN5OGpRVXFsSVpCVmxTUVdpeEJ3Q0hmQnE5c3VZc2MzZzl1UQ?oc=5",
+   "type": "보도",
+   "auto": true,
+   "rawTitle": "인순이 ‘국민디바의 남다른 아우라’ [MK포토] - 매일경제",
+   "tags": [
+    "매일경제",
+    "MK포토"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "인순이, 연예대상 축하무대",
+   "source": "매일경제",
+   "sourceSite": "https://www.mk.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YNHZBbHhwdVRNNmFKMFQzQVhiN1lQYXhxY0ktTC1hVmFna3lXSk51WmV3UmVQZ00wWHJBTFBwLWFwbWVIZVBINUEySGxkZHVxalhV?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "[포토]인순이, 연예대상 축하무대 - 매일경제",
+   "tags": [
+    "매일경제",
+    "포토"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "'KBS 연예대상' 인순이, \"축하공연 왔습니다\"",
+   "source": "entersia.net",
+   "sourceSite": "https://entersia.net",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zcmRCbzQ2eUlqLWpTeWVXdFVCMnRlUWxOdTlwQTJhOUtVQkNJbkU2VUQ3X281M0hhZkFVeDFyZTc2YzlsQjFKdUw5dUNVSlZuVHdN?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "[Ets 포토] 'KBS 연예대상' 인순이, \"축하공연 왔습니다\" - entersia.net",
+   "tags": [
+    "entersia.net",
+    "Ets 포토"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "인순이 합창, KBS 연예대상 40주년 무대 오른다",
+   "source": "재경일보",
+   "sourceSite": "https://news.jkn.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfTEtDQS1KWThTV2hUWmZicVpqb2tmS2tWQlhJNXAxY1ZTMDk4WXJiMnN6cUdfUXZfTEpFNm03THEtU25xbmRwRTlZaw?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "인순이 합창, KBS 연예대상 40주년 무대 오른다 - 재경일보",
+   "tags": [
+    "재경일보"
+   ]
+  },
   {
    "date": "2026-12-25",
    "title": "인순이 - 친구여",
