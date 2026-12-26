@@ -1,8 +1,23 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-26 21:45",
- "count": 198,
+ "updated": "2026-12-27 03:43",
+ "count": 201,
  "items": [
+  {
+   "date": "2026-12-26",
+   "title": "인순이 X KBS 코미디언 공채 신인 코미디언 37인 - 밤이면 밤마다 + 거위의 꿈",
+   "source": "KBS",
+   "sourceSite": "https://www.kbs.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPOFBlcVZvcUxMWm8tVXhJTjFpRGpIbzVGQ0xjRzlqVGU5a2p0aXI5OGNCOGNZbW5wc01oMGd2Q29NYk4xTl9wQUZkVmtEcExUUUI1X0dORFRmQXF5YXM1WmNsNTg4ZG5uLVk1VlJ5SlBaY21xcE5tTlNreXlyeDNQWExYcThzWUp3TmVNd1FIOHlzTk1rTzhmbW44aTNlSVBnUXJNT1JFLXk5OVZhS2tnSnZ0eC1teTBnS2hXMGUxVmV2a0dTNk9JZ3NyLXl5Y2lFTzRxeVRtektjcUkzQXlkTnRkRnhITU14YV9LbF95T2lDN3pMOXhKRUZOVnZHSXdEMG43Qkdta0tWUTYtT281RnFTQzJBcHVDSGQzczVyUlRWU0xHUVJERV9BcmJDRE5MdV9NZHdPa21VX0syRkdMRw?oc=5",
+   "type": "방송",
+   "auto": true,
+   "rawTitle": "인순이 X KBS 코미디언 공채 신인 코미디언 37인 - 밤이면 밤마다 + 거위의 꿈 | KBS 261226 방송 - 대한민국 대표 공영미디어 KBS",
+   "rawSource": "대한민국 대표 공영미디어 KBS",
+   "tags": [
+    "대한민국 대표 공영미디어 KBS",
+    "KBS 261226 방송"
+   ]
+  },
   {
    "date": "2026-12-26",
    "title": "인순이, 국민 디바~",
@@ -47,6 +62,20 @@
   },
   {
    "date": "2026-12-26",
+   "title": "인순이, 국민 디바~",
+   "source": "뉴스엔",
+   "sourceSite": "https://www.newsen.com",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GeklTbzhtYThqUHJSRU5PZWpmbXZTLTd4ZnpmOWQyMS1GdHdNX29pcERGamVHMm5zWHRCUndVTDNyV3VSTlhQd2hJWGhxSGRTUjBranVOS3c5SHlOdFJET1V4a2JSWUN3SDBN?oc=5",
+   "type": "보도",
+   "auto": true,
+   "rawTitle": "인순이, 국민 디바~ [포토엔HD] - 뉴스엔",
+   "tags": [
+    "뉴스엔",
+    "포토엔HD"
+   ]
+  },
+  {
+   "date": "2026-12-26",
    "title": "인순이 `40주년 KBS 연예대상 오프닝 무대를`",
    "source": "마이데일리",
    "sourceSite": "https://www.mydaily.co.kr",
@@ -57,6 +86,21 @@
    "tags": [
     "마이데일리",
     "MD포토"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "인순이 ‘디바의 미소’",
+   "source": "MHN스포츠",
+   "sourceSite": "https://mhnse.com",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56SnZMV3hQSFgxOTl0clZrVUh0MHpQM3p3aU5qdzVMV2NfTWt0Y3lONHVFQ1N1ekJRZWlmQTZRTnYxNHZBdGdWcXIxU2VWNmlFeGp6ZEtnWWhTMWMwQ0RDTGE4Yw?oc=5",
+   "type": "보도",
+   "auto": true,
+   "rawTitle": "[포토] 인순이 ‘디바의 미소’ - mhnse.com",
+   "rawSource": "mhnse.com",
+   "tags": [
+    "mhnse.com",
+    "포토"
    ]
   },
   {

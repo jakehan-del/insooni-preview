@@ -1,26 +1,8 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-26 21:45",
+ "updated": "2026-12-27 03:43",
  "items": [
-  {
-   "date": "2026-12-26",
-   "first": "2026-12-26",
-   "title": "인순이, 국민 디바~",
-   "source": "뉴스엔",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53N3llZmZ1TndlZ3NlVjhiblRqVEprYTIwbXExajdVQVBfMFRVUi1TN0J1VHc3UGwyUUxCV0JpSEo3MVRuT2JDNUdzWFlSYk1FUnFDYjI1YmRRSG5vdWlKdVRfQjRnQ3dRMW1Wa3I0R3Z0RHhoMFlIa2RTcw?oc=5",
-   "type": "보도",
-   "auto": true,
-   "count": 1,
-   "articles": [
-    {
-     "date": "2026-12-26",
-     "title": "인순이, 국민 디바~",
-     "source": "뉴스엔",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53N3llZmZ1TndlZ3NlVjhiblRqVEprYTIwbXExajdVQVBfMFRVUi1TN0J1VHc3UGwyUUxCV0JpSEo3MVRuT2JDNUdzWFlSYk1FUnFDYjI1YmRRSG5vdWlKdVRfQjRnQ3dRMW1Wa3I0R3Z0RHhoMFlIa2RTcw?oc=5"
-    }
-   ]
-  },
   {
    "date": "2026-12-26",
    "first": "2026-12-26",
@@ -60,6 +42,45 @@
   {
    "date": "2026-12-26",
    "first": "2026-12-26",
+   "title": "인순이, 국민 디바~",
+   "source": "뉴스엔",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GeklTbzhtYThqUHJSRU5PZWpmbXZTLTd4ZnpmOWQyMS1GdHdNX29pcERGamVHMm5zWHRCUndVTDNyV3VSTlhQd2hJWGhxSGRTUjBranVOS3c5SHlOdFJET1V4a2JSWUN3SDBN?oc=5",
+   "type": "보도",
+   "auto": true,
+   "count": 1,
+   "articles": [
+    {
+     "date": "2026-12-26",
+     "title": "인순이, 국민 디바~",
+     "source": "뉴스엔",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GeklTbzhtYThqUHJSRU5PZWpmbXZTLTd4ZnpmOWQyMS1GdHdNX29pcERGamVHMm5zWHRCUndVTDNyV3VSTlhQd2hJWGhxSGRTUjBranVOS3c5SHlOdFJET1V4a2JSWUN3SDBN?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE53N3llZmZ1TndlZ3NlVjhiblRqVEprYTIwbXExajdVQVBfMFRVUi1TN0J1VHc3UGwyUUxCV0JpSEo3MVRuT2JDNUdzWFlSYk1FUnFDYjI1YmRRSG5vdWlKdVRfQjRnQ3dRMW1Wa3I0R3Z0RHhoMFlIa2RTcw?oc=5"
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "first": "2026-12-26",
+   "title": "인순이 ‘디바의 미소’",
+   "source": "MHN스포츠",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56SnZMV3hQSFgxOTl0clZrVUh0MHpQM3p3aU5qdzVMV2NfTWt0Y3lONHVFQ1N1ekJRZWlmQTZRTnYxNHZBdGdWcXIxU2VWNmlFeGp6ZEtnWWhTMWMwQ0RDTGE4Yw?oc=5",
+   "type": "보도",
+   "auto": true,
+   "count": 1,
+   "articles": [
+    {
+     "date": "2026-12-26",
+     "title": "인순이 ‘디바의 미소’",
+     "source": "MHN스포츠",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56SnZMV3hQSFgxOTl0clZrVUh0MHpQM3p3aU5qdzVMV2NfTWt0Y3lONHVFQ1N1ekJRZWlmQTZRTnYxNHZBdGdWcXIxU2VWNmlFeGp6ZEtnWWhTMWMwQ0RDTGE4Yw?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "first": "2026-12-26",
    "title": "인순이 ‘국민디바의 남다른 아우라’",
    "source": "매일경제",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MHl6Skt1NlJ4UVo1Q284emZoWi1MRE45cFN6bndYNE9LWTVnSk54eHlRclN5OGpRVXFsSVpCVmxTUVdpeEJ3Q0hmQnE5c3VZc2MzZzl1UQ?oc=5",
@@ -90,6 +111,30 @@
      "title": "'KBS 연예대상' 인순이, \"축하공연 왔습니다\"",
      "source": "entersia.net",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zcmRCbzQ2eUlqLWpTeWVXdFVCMnRlUWxOdTlwQTJhOUtVQkNJbkU2VUQ3X281M0hhZkFVeDFyZTc2YzlsQjFKdUw5dUNVSlZuVHdN?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "first": "2026-12-25",
+   "title": "인순이 X KBS 코미디언 공채 신인 코미디언 37인 - 밤이면 밤마다 + 거위의 꿈",
+   "source": "KBS",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPOFBlcVZvcUxMWm8tVXhJTjFpRGpIbzVGQ0xjRzlqVGU5a2p0aXI5OGNCOGNZbW5wc01oMGd2Q29NYk4xTl9wQUZkVmtEcExUUUI1X0dORFRmQXF5YXM1WmNsNTg4ZG5uLVk1VlJ5SlBaY21xcE5tTlNreXlyeDNQWExYcThzWUp3TmVNd1FIOHlzTk1rTzhmbW44aTNlSVBnUXJNT1JFLXk5OVZhS2tnSnZ0eC1teTBnS2hXMGUxVmV2a0dTNk9JZ3NyLXl5Y2lFTzRxeVRtektjcUkzQXlkTnRkRnhITU14YV9LbF95T2lDN3pMOXhKRUZOVnZHSXdEMG43Qkdta0tWUTYtT281RnFTQzJBcHVDSGQzczVyUlRWU0xHUVJERV9BcmJDRE5MdV9NZHdPa21VX0syRkdMRw?oc=5",
+   "type": "방송",
+   "auto": true,
+   "count": 2,
+   "articles": [
+    {
+     "date": "2026-12-26",
+     "title": "인순이 X KBS 코미디언 공채 신인 코미디언 37인 - 밤이면 밤마다 + 거위의 꿈",
+     "source": "KBS",
+     "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPOFBlcVZvcUxMWm8tVXhJTjFpRGpIbzVGQ0xjRzlqVGU5a2p0aXI5OGNCOGNZbW5wc01oMGd2Q29NYk4xTl9wQUZkVmtEcExUUUI1X0dORFRmQXF5YXM1WmNsNTg4ZG5uLVk1VlJ5SlBaY21xcE5tTlNreXlyeDNQWExYcThzWUp3TmVNd1FIOHlzTk1rTzhmbW44aTNlSVBnUXJNT1JFLXk5OVZhS2tnSnZ0eC1teTBnS2hXMGUxVmV2a0dTNk9JZ3NyLXl5Y2lFTzRxeVRtektjcUkzQXlkTnRkRnhITU14YV9LbF95T2lDN3pMOXhKRUZOVnZHSXdEMG43Qkdta0tWUTYtT281RnFTQzJBcHVDSGQzczVyUlRWU0xHUVJERV9BcmJDRE5MdV9NZHdPa21VX0syRkdMRw?oc=5"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "인순이 - 친구여",
+     "source": "KBS",
+     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNazNMbUZuaXVISTFjMTQyN1FHeFR6VG1lVjFTT1BxclBVY1MzRnRxc0w0RWhBVWhIUkI4bkpCSmZyM3lfUGJFa1NRQ1lnU3BzV0RXU1g1X2tYMDFmS2YwR0dxQnNITXNlNFNpdU56VjJBN2FtUFdjcUF5d2N0bXd5ekQ5MHRhU25rU3g2SzZxbnFBaFlWYVZGN1ZsbG5nTzVSUUN0NkY4ZmpqTGdlWjdTUDZ4cXZDTXFmd0R5TF9wZ19tRTdERWM2d0JaT2hhNlh4V0tzWktxS0pNRDV2eFdoSGdpekEwNFFOV2NMUzVibXk0QWY0MDRjT1FUdUlULVRIZGxjR2JlclNTVFQ2Qk5wTGltemtQUUthTzNTaTc0dGMwOWVHRHFkWVpfMVZqVzFWbVBpVkhfVVlicmhQM3VJbnd3?oc=5"
     }
    ]
   },
@@ -213,24 +258,6 @@
      "title": "인순이·성시경, KBS 연예대상 40주년 축하무대",
      "source": "톱스타뉴스",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hS240WE1Hc0dDS1M1TVhhTW02OUd0S05OSzE4Rmc1dmpZV2lTV2dtd3QxMk1NcUlHXzlVbHFuY0o4enlQZmxnWnh2WF9UR0Q1MFpUeFVOZUJYVkN4OWJMRUZ3NWdhRHdvT0ZXS0dJZy1vZw?oc=5"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "first": "2026-12-25",
-   "title": "인순이 - 친구여",
-   "source": "KBS",
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNazNMbUZuaXVISTFjMTQyN1FHeFR6VG1lVjFTT1BxclBVY1MzRnRxc0w0RWhBVWhIUkI4bkpCSmZyM3lfUGJFa1NRQ1lnU3BzV0RXU1g1X2tYMDFmS2YwR0dxQnNITXNlNFNpdU56VjJBN2FtUFdjcUF5d2N0bXd5ekQ5MHRhU25rU3g2SzZxbnFBaFlWYVZGN1ZsbG5nTzVSUUN0NkY4ZmpqTGdlWjdTUDZ4cXZDTXFmd0R5TF9wZ19tRTdERWM2d0JaT2hhNlh4V0tzWktxS0pNRDV2eFdoSGdpekEwNFFOV2NMUzVibXk0QWY0MDRjT1FUdUlULVRIZGxjR2JlclNTVFQ2Qk5wTGltemtQUUthTzNTaTc0dGMwOWVHRHFkWVpfMVZqVzFWbVBpVkhfVVlicmhQM3VJbnd3?oc=5",
-   "type": "보도",
-   "auto": true,
-   "count": 1,
-   "articles": [
-    {
-     "date": "2026-12-25",
-     "title": "인순이 - 친구여",
-     "source": "KBS",
-     "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNazNMbUZuaXVISTFjMTQyN1FHeFR6VG1lVjFTT1BxclBVY1MzRnRxc0w0RWhBVWhIUkI4bkpCSmZyM3lfUGJFa1NRQ1lnU3BzV0RXU1g1X2tYMDFmS2YwR0dxQnNITXNlNFNpdU56VjJBN2FtUFdjcUF5d2N0bXd5ekQ5MHRhU25rU3g2SzZxbnFBaFlWYVZGN1ZsbG5nTzVSUUN0NkY4ZmpqTGdlWjdTUDZ4cXZDTXFmd0R5TF9wZ19tRTdERWM2d0JaT2hhNlh4V0tzWktxS0pNRDV2eFdoSGdpekEwNFFOV2NMUzVibXk0QWY0MDRjT1FUdUlULVRIZGxjR2JlclNTVFQ2Qk5wTGltemtQUUthTzNTaTc0dGMwOWVHRHFkWVpfMVZqVzFWbVBpVkhfVVlicmhQM3VJbnd3?oc=5"
     }
    ]
   },
