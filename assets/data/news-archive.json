@@ -1,8 +1,22 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-27 03:43",
- "count": 201,
+ "updated": "2026-12-27 21:56",
+ "count": 203,
  "items": [
+  {
+   "date": "2026-12-27",
+   "title": "인순이, ‘40주년 연예대상의 축하무대 선보일 가수’ (2026 KBS 연예대상)",
+   "source": "톱스타뉴스",
+   "sourceSite": "https://www.topstarnews.net",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUaVRBeEM4MVRjSE05NzdiLVJ1TW1ucFZxY2FrR2JZdGVqRFU0N25pWmZTdEhINGxrV1JNUlNsWDdpQWNTd2RIX2N6ZkdxQzM5SEhDQ3pPZ21OdXlfVV8tQ1FtUGFSakFOMGRtSkJPR2pRZw?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "[HD포토] 인순이, ‘40주년 연예대상의 축하무대 선보일 가수’ (2026 KBS 연예대상) - 톱스타뉴스",
+   "tags": [
+    "톱스타뉴스",
+    "HD포토"
+   ]
+  },
   {
    "date": "2026-12-26",
    "title": "인순이 X KBS 코미디언 공채 신인 코미디언 37인 - 밤이면 밤마다 + 거위의 꿈",
@@ -156,6 +170,20 @@
    "rawTitle": "인순이 합창, KBS 연예대상 40주년 무대 오른다 - 재경일보",
    "tags": [
     "재경일보"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "인순이, 연예대상 축하무대",
+   "source": "매일경제",
+   "sourceSite": "https://m.mk.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0wOVcxMmN6Q0tvNHBoZUFwaFZOQlNRdVhySHlhckhiZVNLMmpOdEpqUXZLSUlWdzNpcldqcE5pdU4xZDgwR0E?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "[포토]인순이, 연예대상 축하무대 - 매일경제",
+   "tags": [
+    "매일경제",
+    "포토"
    ]
   },
   {

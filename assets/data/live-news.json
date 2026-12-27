@@ -1,8 +1,140 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-27 03:43",
+ "updated": "2026-12-27 21:56",
  "items": [
+  {
+   "date": "2026-12-27",
+   "first": "2026-12-10",
+   "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대",
+   "source": "브레이크뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtZno4TVFlMktsZlNQZkRXMEJreHozQUotdXVKMTlvLUJubEtMTkhxUGt4cG15azlxOXdZOUdjdTY2QQ?oc=5",
+   "type": "공연",
+   "auto": true,
+   "count": 17,
+   "articles": [
+    {
+     "date": "2026-12-10",
+     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대",
+     "source": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtZno4TVFlMktsZlNQZkRXMEJreHozQUotdXVKMTlvLUJubEtMTkhxUGt4cG15azlxOXdZOUdjdTY2QQ?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QaUw5YUxrTHVkWFY2U1VxQ2xMdVVRbTdLTzA3U2hzY2UyZTNJeDJjcWpEZmlmR19wN3MzamNZLVFjbE1PbWo2dQ?oc=5"
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "title": "인순이, ‘40주년 연예대상의 축하무대 선보일 가수’ (2026 KBS 연예대상)",
+     "source": "톱스타뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUaVRBeEM4MVRjSE05NzdiLVJ1TW1ucFZxY2FrR2JZdGVqRFU0N25pWmZTdEhINGxrV1JNUlNsWDdpQWNTd2RIX2N6ZkdxQzM5SEhDQ3pPZ21OdXlfVV8tQ1FtUGFSakFOMGRtSkJPR2pRZw?oc=5"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "인순이 `40주년 KBS 연예대상 오프닝 무대를`",
+     "source": "마이데일리",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiQzd1UmhObjFUWVFUcngzY2J2NC1CdTltbkgyN1dXVW5tazdab0NiLVNSZ2h6LVk2d1BjQUMyU0xvMkRWUG01dGpMV0tfWmJCWERmc1dOSnM3ZUZrVTVVZTBaSWd2Zw?oc=5"
+    },
+    {
+     "date": "2026-12-26",
+     "title": "인순이, 연예대상 축하무대",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0wOVcxMmN6Q0tvNHBoZUFwaFZOQlNRdVhySHlhckhiZVNLMmpOdEpqUXZLSUlWdzNpcldqcE5pdU4xZDgwR0E?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YNHZBbHhwdVRNNmFKMFQzQVhiN1lQYXhxY0ktTC1hVmFna3lXSk51WmV3UmVQZ00wWHJBTFBwLWFwbWVIZVBINUEySGxkZHVxalhV?oc=5"
+     ]
+    },
+    {
+     "date": "2026-12-26",
+     "title": "인순이 합창, KBS 연예대상 40주년 무대 오른다",
+     "source": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfTEtDQS1KWThTV2hUWmZicVpqb2tmS2tWQlhJNXAxY1ZTMDk4WXJiMnN6cUdfUXZfTEpFNm03THEtU25xbmRwRTlZaw?oc=5"
+    },
+    {
+     "date": "2026-12-14",
+     "title": "‘40주년’ KBS 연예대상, 신동엽·성시경·나연 티저 공개..인순이·리센느 축하 무대",
+     "source": "브레이크뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BblI2TjU4ajdsTUpWc2pFX2dPZHFGQlNHQThfRGJ0c0JDTzlaTkg0emJDZVI3T3pkdXN5YmNyajVVRG5QQ2pv?oc=5"
+    },
+    {
+     "date": "2026-12-14",
+     "title": "인순이·박서진 등 KBS 연예대상 축하무대 예고…26일 여의도서",
+     "source": "한국가요예술방송원",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Pa2xiVmc1R0tGYmVoT2FjeDgwVDlnMzJSZVZXUi1WX2ZWUzQ0N1Exb1FtQldRUUdWZG9rbHhkRmlQc3REZ1B1NWZITFBFZHJrNXRjNmhFMVRmckcwNEIxUHNHcw?oc=5"
+    },
+    {
+     "date": "2026-12-12",
+     "title": "'KBS연예대상' 40주년 축하무대... 인순이·성시경·박서진·딘딘·리센느",
+     "source": "KBS",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MUkZmQnptc2JHS1d0SWdFRHYxU2hvaXBHU0R1QUlGSndmUjBuM3RNd3pydkpCNTBzNnQ3MVRWTC1YN09rZHlLamFuZ3o4NnM0YUNmc2p4RHl0cDZ6Q3c?oc=5"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "KBS연예대상, 인순이·성시경·박서진 축하 무대",
+     "source": "bnt뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETHdHRHE0em9oSG8wckpta1lBT1F6TFRGY2lWd3hvY3NoQ2VmdWhKQVNORndMWmhranFsVl9ueS1hdkxNc1Vzbm5VdHNPQklnNFRvQnoySWRhZjVvOWJKcFBocG8?oc=5"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "인순이·성시경부터 트로트 5인방까지…40주년 맞은 ‘2026 KBS 연예대상’, 초호화 축하 무대 예고 - https://www.frame-less.co.kr/",
+     "source": "https://www.frame-less.co.kr/",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKYWtqY093TXUtano4M0hoaFNfVFl3UDlSLS1wci1KaHloVzQ5YllQQldCMXlCbWVMUFNEbC12MU9GblJGMXZORWszM3QtQ0x4RHFLYmV0Yy1weWtLd05xNWJzRTUzWnRGeGZKMGl3?oc=5"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다!",
+     "source": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NUFFNclN0YVJ6c25pRUVJM1Q1bzdGMmRWbzZ5VTd0a3J5TGZLX3gyaE15X1FyZmNsWXV0MDVCVTN4TXNVT2NubVBMYmxUa0ItWGpOLUFRVkdDc2x5NWfSAWNBVV95cUxOQVE2TG1fNU5JaFJHLUJfblZDd2pGMldKSDBxUkNFZFRMMlVpdjVGNUp1Z3pYZTBqenNabTRJNWdpVnlOZXBWMlY1ZHM0c1V1X1JQc1lJQ3cwZEd2aWpQa09SNmM?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Y9IBY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Yw?oc=5"
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 축하 무대",
+     "source": "뉴스엔",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80bC1POUg4ak5SVktxSG44UzdwTHR1S0xWdkxnSnpxTS15MVpVOTlWdHJWaUN2eV9FQmhBS2JrOGVqOVpmM2hSdEtfd2VhS0QydUtBZmpwVWpZYmVCNVFLcDNuWERkbVh3?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PQ05HN0xhMHRFVFo5eGt2TUNuejdxdWVfS0NFczJaYVYtOTFGSmVJZ055RUR4TEtPN1JTX0VpTUtBRVNjclZGQVFqMDhILWFWTlZ4VXNjN18wclhob1hpX1ZhWnZxa2wySEhoUjlhOVYyWmxKMkMzN0pucw?oc=5"
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "title": "인순이→리센느, ‘2026 KBS 연예대상’ 출격…세대 아우르는 축하 무대",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WcVpYZl9yZ0ZmajM4MEdHUDBzdDJyTXVfVmxFbXNUcGhkZ0wxTFNsSmN2RUJyekFISmZ5WS00cXdzZ3RZQnc?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kSkJlMFNhdDZFWUZoSkI2VVBGSUtiQUZsdllFZkFMVFREbFpVUldKV2EtemhqaWhoSGpyQVV0OFNzU3VFVk41bjdKSlNsN3E5bVBvcWFkZ3RVR2p5dFcyWXdxWi1MZw?oc=5"
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "title": "인순이·성시경→리센느…‘KBS 연예대상’ 축하 무대 오른다",
+     "source": "미디어펜",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oRmsyOUNrSTdjbGRNNFFuS01jZFZndmFvMTBVYUFURnIxWVljci12Y0Jla3NaaHF4ZUFHVGVtU1NQWTBuU0ZUN01tRUxzV2UydHYxd9IBWEFVX3lxTE1TbDZLaGxGUXlucm8tNnl4UmJoejZEMjR2em9mS3JNU0FRdG1TbVJ3WVAzWDNfUlVpbkhfOWlXSU9kRUlCU1RHcFdmQTlYRUxMM2UwVUdNWWQ?oc=5"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
+     "source": "스타데일리뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5"
+    },
+    {
+     "date": "2026-12-10",
+     "title": "‘2026 KBS 연예대상’ 인순이·성시경·박서진·딘딘·리센느, 40주년 축하 무대 오른다!",
+     "source": "시사투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KX3g0ZklsTnVfcG52U1U2RE1VOVN6NnZISTZuaDctbU1zbzNpdkhMSFh3b3E2UFJYNGZlQlR2T19aMFBFQTRhSDJ5NzdlU0wzM0oxbldOV3VCLUE10gFXQVVfeXFMTVZvdUY4alJBV2luRnVNM1pNMXc3NUhqZW9YVTVPemRaVFh3TzJBSWNrX3J0bE8teTNKel96MS1EN0dJQnpRcS1iNDVJeUc0MVZ3cDJsNmtv?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzOC13cDA3UmFxQ2pUa3JaWTVETlNZWjdtTEdZM3FJUzJ4ODdIYlpxcWtSeUduR1JrVEs0UGloWkZnakJnS2MzVzZEOVU4WFR3bmtoV2c5Zm5OSjVr0gFcQVVfeXFMUDM4LXdwMDdSYXFDalRrclpZNUROU1laN21MR1kzcUlTMng4N0hiWnFxa1J5R25HUmtUSzRQaWhaRmdqQmdLYzNXNkQ5VThYVHdua2hXZzlmbk5KNWs?oc=5"
+     ]
+    },
+    {
+     "date": "2026-12-10",
+     "title": "인순이·성시경, KBS 연예대상 40주년 축하무대",
+     "source": "톱스타뉴스",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hS240WE1Hc0dDS1M1TVhhTW02OUd0S05OSzE4Rmc1dmpZV2lTV2dtd3QxMk1NcUlHXzlVbHFuY0o4enlQZmxnWnh2WF9UR0Q1MFpUeFVOZUJYVkN4OWJMRUZ3NWdhRHdvT0ZXS0dJZy1vZw?oc=5"
+    }
+   ]
+  },
   {
    "date": "2026-12-26",
    "first": "2026-12-26",
@@ -135,129 +267,6 @@
      "title": "인순이 - 친구여",
      "source": "KBS",
      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNazNMbUZuaXVISTFjMTQyN1FHeFR6VG1lVjFTT1BxclBVY1MzRnRxc0w0RWhBVWhIUkI4bkpCSmZyM3lfUGJFa1NRQ1lnU3BzV0RXU1g1X2tYMDFmS2YwR0dxQnNITXNlNFNpdU56VjJBN2FtUFdjcUF5d2N0bXd5ekQ5MHRhU25rU3g2SzZxbnFBaFlWYVZGN1ZsbG5nTzVSUUN0NkY4ZmpqTGdlWjdTUDZ4cXZDTXFmd0R5TF9wZ19tRTdERWM2d0JaT2hhNlh4V0tzWktxS0pNRDV2eFdoSGdpekEwNFFOV2NMUzVibXk0QWY0MDRjT1FUdUlULVRIZGxjR2JlclNTVFQ2Qk5wTGltemtQUUthTzNTaTc0dGMwOWVHRHFkWVpfMVZqVzFWbVBpVkhfVVlicmhQM3VJbnd3?oc=5"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "first": "2026-12-10",
-   "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
-   "source": "스타데일리뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5",
-   "type": "공연",
-   "auto": true,
-   "count": 16,
-   "articles": [
-    {
-     "date": "2026-12-10",
-     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다",
-     "source": "스타데일리뉴스",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HU1R6NXRZZ3hLTEExUWtRWEU1ME0wamU2QjhOa3FZQnZhY3BPZ3pjVVBlM2stYnZWYnBuRWJ4bzVLNVgwNTVnekVuam55eXl6cVpxM0Z2TmRUQkZ1UEhrWXRRM1lsS3htNUJPN0VJUEcxX3FU?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "title": "인순이 `40주년 KBS 연예대상 오프닝 무대를`",
-     "source": "마이데일리",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiQzd1UmhObjFUWVFUcngzY2J2NC1CdTltbkgyN1dXVW5tazdab0NiLVNSZ2h6LVk2d1BjQUMyU0xvMkRWUG01dGpMV0tfWmJCWERmc1dOSnM3ZUZrVTVVZTBaSWd2Zw?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "title": "인순이, 연예대상 축하무대",
-     "source": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YNHZBbHhwdVRNNmFKMFQzQVhiN1lQYXhxY0ktTC1hVmFna3lXSk51WmV3UmVQZ00wWHJBTFBwLWFwbWVIZVBINUEySGxkZHVxalhV?oc=5"
-    },
-    {
-     "date": "2026-12-26",
-     "title": "인순이 합창, KBS 연예대상 40주년 무대 오른다",
-     "source": "재경일보",
-     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfTEtDQS1KWThTV2hUWmZicVpqb2tmS2tWQlhJNXAxY1ZTMDk4WXJiMnN6cUdfUXZfTEpFNm03THEtU25xbmRwRTlZaw?oc=5"
-    },
-    {
-     "date": "2026-12-14",
-     "title": "‘40주년’ KBS 연예대상, 신동엽·성시경·나연 티저 공개..인순이·리센느 축하 무대",
-     "source": "브레이크뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BblI2TjU4ajdsTUpWc2pFX2dPZHFGQlNHQThfRGJ0c0JDTzlaTkg0emJDZVI3T3pkdXN5YmNyajVVRG5QQ2pv?oc=5"
-    },
-    {
-     "date": "2026-12-14",
-     "title": "인순이·박서진 등 KBS 연예대상 축하무대 예고…26일 여의도서",
-     "source": "한국가요예술방송원",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Pa2xiVmc1R0tGYmVoT2FjeDgwVDlnMzJSZVZXUi1WX2ZWUzQ0N1Exb1FtQldRUUdWZG9rbHhkRmlQc3REZ1B1NWZITFBFZHJrNXRjNmhFMVRmckcwNEIxUHNHcw?oc=5"
-    },
-    {
-     "date": "2026-12-12",
-     "title": "'KBS연예대상' 40주년 축하무대... 인순이·성시경·박서진·딘딘·리센느",
-     "source": "KBS",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MUkZmQnptc2JHS1d0SWdFRHYxU2hvaXBHU0R1QUlGSndmUjBuM3RNd3pydkpCNTBzNnQ3MVRWTC1YN09rZHlLamFuZ3o4NnM0YUNmc2p4RHl0cDZ6Q3c?oc=5"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "KBS연예대상, 인순이·성시경·박서진 축하 무대",
-     "source": "bnt뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETHdHRHE0em9oSG8wckpta1lBT1F6TFRGY2lWd3hvY3NoQ2VmdWhKQVNORndMWmhranFsVl9ueS1hdkxNc1Vzbm5VdHNPQklnNFRvQnoySWRhZjVvOWJKcFBocG8?oc=5"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "인순이·성시경부터 트로트 5인방까지…40주년 맞은 ‘2026 KBS 연예대상’, 초호화 축하 무대 예고 - https://www.frame-less.co.kr/",
-     "source": "https://www.frame-less.co.kr/",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKYWtqY093TXUtano4M0hoaFNfVFl3UDlSLS1wci1KaHloVzQ5YllQQldCMXlCbWVMUFNEbC12MU9GblJGMXZORWszM3QtQ0x4RHFLYmV0Yy1weWtLd05xNWJzRTUzWnRGeGZKMGl3?oc=5"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대 오른다!",
-     "source": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NUFFNclN0YVJ6c25pRUVJM1Q1bzdGMmRWbzZ5VTd0a3J5TGZLX3gyaE15X1FyZmNsWXV0MDVCVTN4TXNVT2NubVBMYmxUa0ItWGpOLUFRVkdDc2x5NWfSAWNBVV95cUxOQVE2TG1fNU5JaFJHLUJfblZDd2pGMldKSDBxUkNFZFRMMlVpdjVGNUp1Z3pYZTBqenNabTRJNWdpVnlOZXBWMlY1ZHM0c1V1X1JQc1lJQ3cwZEd2aWpQa09SNmM?oc=5",
-     "alt": [
-      "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Y9IBY0FVX3lxTE5BUTZMbV81TkloUkctQl9uVkN3akYyV0pIMHFSQ0VkVEwyVWl2NUY1SnVnelhlMGp6c1ptNEk1Z2lWeU5lcFYyVjVkczRzVXVfUlBzWUlDdzBkR3ZpalBrT1I2Yw?oc=5"
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 축하 무대",
-     "source": "뉴스엔",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80bC1POUg4ak5SVktxSG44UzdwTHR1S0xWdkxnSnpxTS15MVpVOTlWdHJWaUN2eV9FQmhBS2JrOGVqOVpmM2hSdEtfd2VhS0QydUtBZmpwVWpZYmVCNVFLcDNuWERkbVh3?oc=5",
-     "alt": [
-      "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PQ05HN0xhMHRFVFo5eGt2TUNuejdxdWVfS0NFczJaYVYtOTFGSmVJZ055RUR4TEtPN1JTX0VpTUtBRVNjclZGQVFqMDhILWFWTlZ4VXNjN18wclhob1hpX1ZhWnZxa2wySEhoUjlhOVYyWmxKMkMzN0pucw?oc=5"
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "title": "인순이→리센느, ‘2026 KBS 연예대상’ 출격…세대 아우르는 축하 무대",
-     "source": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WcVpYZl9yZ0ZmajM4MEdHUDBzdDJyTXVfVmxFbXNUcGhkZ0wxTFNsSmN2RUJyekFISmZ5WS00cXdzZ3RZQnc?oc=5",
-     "alt": [
-      "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5kSkJlMFNhdDZFWUZoSkI2VVBGSUtiQUZsdllFZkFMVFREbFpVUldKV2EtemhqaWhoSGpyQVV0OFNzU3VFVk41bjdKSlNsN3E5bVBvcWFkZ3RVR2p5dFcyWXdxWi1MZw?oc=5"
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "title": "인순이·성시경→리센느…‘KBS 연예대상’ 축하 무대 오른다",
-     "source": "미디어펜",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oRmsyOUNrSTdjbGRNNFFuS01jZFZndmFvMTBVYUFURnIxWVljci12Y0Jla3NaaHF4ZUFHVGVtU1NQWTBuU0ZUN01tRUxzV2UydHYxd9IBWEFVX3lxTE1TbDZLaGxGUXlucm8tNnl4UmJoejZEMjR2em9mS3JNU0FRdG1TbVJ3WVAzWDNfUlVpbkhfOWlXSU9kRUlCU1RHcFdmQTlYRUxMM2UwVUdNWWQ?oc=5"
-    },
-    {
-     "date": "2026-12-10",
-     "title": "인순이·성시경·박서진·딘딘·리센느, ‘2026 KBS 연예대상’ 40주년 축하 무대",
-     "source": "브레이크뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAtZno4TVFlMktsZlNQZkRXMEJreHozQUotdXVKMTlvLUJubEtMTkhxUGt4cG15azlxOXdZOUdjdTY2QQ?oc=5",
-     "alt": [
-      "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1QaUw5YUxrTHVkWFY2U1VxQ2xMdVVRbTdLTzA3U2hzY2UyZTNJeDJjcWpEZmlmR19wN3MzamNZLVFjbE1PbWo2dQ?oc=5"
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "title": "‘2026 KBS 연예대상’ 인순이·성시경·박서진·딘딘·리센느, 40주년 축하 무대 오른다!",
-     "source": "시사투데이",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KX3g0ZklsTnVfcG52U1U2RE1VOVN6NnZISTZuaDctbU1zbzNpdkhMSFh3b3E2UFJYNGZlQlR2T19aMFBFQTRhSDJ5NzdlU0wzM0oxbldOV3VCLUE10gFXQVVfeXFMTVZvdUY4alJBV2luRnVNM1pNMXc3NUhqZW9YVTVPemRaVFh3TzJBSWNrX3J0bE8teTNKel96MS1EN0dJQnpRcS1iNDVJeUc0MVZ3cDJsNmtv?oc=5",
-     "alt": [
-      "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzOC13cDA3UmFxQ2pUa3JaWTVETlNZWjdtTEdZM3FJUzJ4ODdIYlpxcWtSeUduR1JrVEs0UGloWkZnakJnS2MzVzZEOVU4WFR3bmtoV2c5Zm5OSjVr0gFcQVVfeXFMUDM4LXdwMDdSYXFDalRrclpZNUROU1laN21MR1kzcUlTMng4N0hiWnFxa1J5R25HUmtUSzRQaWhaRmdqQmdLYzNXNkQ5VThYVHdua2hXZzlmbk5KNWs?oc=5"
-     ]
-    },
-    {
-     "date": "2026-12-10",
-     "title": "인순이·성시경, KBS 연예대상 40주년 축하무대",
-     "source": "톱스타뉴스",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hS240WE1Hc0dDS1M1TVhhTW02OUd0S05OSzE4Rmc1dmpZV2lTV2dtd3QxMk1NcUlHXzlVbHFuY0o4enlQZmxnWnh2WF9UR0Q1MFpUeFVOZUJYVkN4OWJMRUZ3NWdhRHdvT0ZXS0dJZy1vZw?oc=5"
     }
    ]
   },
