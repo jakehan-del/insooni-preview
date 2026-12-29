@@ -1,7 +1,7 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-28 03:45",
- "count": 204,
+ "updated": "2026-12-29 10:40",
+ "count": 205,
  "items": [
   {
    "date": "2026-12-27",
@@ -108,6 +108,20 @@
    "source": "마이데일리",
    "sourceSite": "https://www.mydaily.co.kr",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiQzd1UmhObjFUWVFUcngzY2J2NC1CdTltbkgyN1dXVW5tazdab0NiLVNSZ2h6LVk2d1BjQUMyU0xvMkRWUG01dGpMV0tfWmJCWERmc1dOSnM3ZUZrVTVVZTBaSWd2Zw?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "[MD포토] 인순이 `40주년 KBS 연예대상 오프닝 무대를` - 마이데일리",
+   "tags": [
+    "마이데일리",
+    "MD포토"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "인순이 `40주년 KBS 연예대상 오프닝 무대를`",
+   "source": "마이데일리",
+   "sourceSite": "https://mydaily.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UX21ybTZUVncydWJkQ2IwRlpOVXpYa0poMlVzWW9GYnRlTVZNUDdxU0ZXNTU2MmRFb1A2TkVickxINkZLMk9PSDQ1bVBGb056NHFWUlp6RFhQQnVsNE9oWA?oc=5",
    "type": "공연",
    "auto": true,
    "rawTitle": "[MD포토] 인순이 `40주년 KBS 연예대상 오프닝 무대를` - 마이데일리",

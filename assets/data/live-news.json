@@ -1,7 +1,7 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-28 03:45",
+ "updated": "2026-12-29 10:40",
  "items": [
   {
    "date": "2026-12-27",
@@ -32,7 +32,10 @@
      "date": "2026-12-26",
      "title": "인순이 `40주년 KBS 연예대상 오프닝 무대를`",
      "source": "마이데일리",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiQzd1UmhObjFUWVFUcngzY2J2NC1CdTltbkgyN1dXVW5tazdab0NiLVNSZ2h6LVk2d1BjQUMyU0xvMkRWUG01dGpMV0tfWmJCWERmc1dOSnM3ZUZrVTVVZTBaSWd2Zw?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5UX21ybTZUVncydWJkQ2IwRlpOVXpYa0poMlVzWW9GYnRlTVZNUDdxU0ZXNTU2MmRFb1A2TkVickxINkZLMk9PSDQ1bVBGb056NHFWUlp6RFhQQnVsNE9oWA?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiQzd1UmhObjFUWVFUcngzY2J2NC1CdTltbkgyN1dXVW5tazdab0NiLVNSZ2h6LVk2d1BjQUMyU0xvMkRWUG01dGpMV0tfWmJCWERmc1dOSnM3ZUZrVTVVZTBaSWd2Zw?oc=5"
+     ]
     },
     {
      "date": "2026-12-26",
