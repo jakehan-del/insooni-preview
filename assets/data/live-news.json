@@ -1,7 +1,7 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-29 10:40",
+ "updated": "2026-12-30 02:49",
  "items": [
   {
    "date": "2026-12-27",
@@ -210,24 +210,6 @@
   {
    "date": "2026-12-26",
    "first": "2026-12-26",
-   "title": "인순이 ‘국민디바의 남다른 아우라’",
-   "source": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MHl6Skt1NlJ4UVo1Q284emZoWi1MRE45cFN6bndYNE9LWTVnSk54eHlRclN5OGpRVXFsSVpCVmxTUVdpeEJ3Q0hmQnE5c3VZc2MzZzl1UQ?oc=5",
-   "type": "보도",
-   "auto": true,
-   "count": 1,
-   "articles": [
-    {
-     "date": "2026-12-26",
-     "title": "인순이 ‘국민디바의 남다른 아우라’",
-     "source": "매일경제",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MHl6Skt1NlJ4UVo1Q284emZoWi1MRE45cFN6bndYNE9LWTVnSk54eHlRclN5OGpRVXFsSVpCVmxTUVdpeEJ3Q0hmQnE5c3VZc2MzZzl1UQ?oc=5"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "first": "2026-12-26",
    "title": "'KBS 연예대상' 인순이, \"축하공연 왔습니다\"",
    "source": "entersia.net",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zcmRCbzQ2eUlqLWpTeWVXdFVCMnRlUWxOdTlwQTJhOUtVQkNJbkU2VUQ3X281M0hhZkFVeDFyZTc2YzlsQjFKdUw5dUNVSlZuVHdN?oc=5",
@@ -240,6 +222,27 @@
      "title": "'KBS 연예대상' 인순이, \"축하공연 왔습니다\"",
      "source": "entersia.net",
      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zcmRCbzQ2eUlqLWpTeWVXdFVCMnRlUWxOdTlwQTJhOUtVQkNJbkU2VUQ3X281M0hhZkFVeDFyZTc2YzlsQjFKdUw5dUNVSlZuVHdN?oc=5"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "first": "2026-12-26",
+   "title": "인순이 ‘국민디바의 남다른 아우라’",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1FLUFrV3RBQkVRVGxxSDM0MkdNeEZhTlNWODNqemRuV195RmZhMWkxajE1Vy1LVW94c1dFMjFqa3NyZmQ3clE?oc=5",
+   "type": "보도",
+   "auto": true,
+   "count": 1,
+   "articles": [
+    {
+     "date": "2026-12-26",
+     "title": "인순이 ‘국민디바의 남다른 아우라’",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1FLUFrV3RBQkVRVGxxSDM0MkdNeEZhTlNWODNqemRuV195RmZhMWkxajE1Vy1LVW94c1dFMjFqa3NyZmQ3clE?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05MHl6Skt1NlJ4UVo1Q284emZoWi1MRE45cFN6bndYNE9LWTVnSk54eHlRclN5OGpRVXFsSVpCVmxTUVdpeEJ3Q0hmQnE5c3VZc2MzZzl1UQ?oc=5"
+     ]
     }
    ]
   },

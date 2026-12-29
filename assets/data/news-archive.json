@@ -1,7 +1,7 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-29 10:40",
- "count": 205,
+ "updated": "2026-12-30 02:49",
+ "count": 206,
  "items": [
   {
    "date": "2026-12-27",
@@ -198,6 +198,20 @@
    "rawTitle": "인순이 합창, KBS 연예대상 40주년 무대 오른다 - 재경일보",
    "tags": [
     "재경일보"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "title": "인순이 ‘국민디바의 남다른 아우라’",
+   "source": "매일경제",
+   "sourceSite": "https://m.mk.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1FLUFrV3RBQkVRVGxxSDM0MkdNeEZhTlNWODNqemRuV195RmZhMWkxajE1Vy1LVW94c1dFMjFqa3NyZmQ3clE?oc=5",
+   "type": "보도",
+   "auto": true,
+   "rawTitle": "인순이 ‘국민디바의 남다른 아우라’ [MK포토] - 매일경제",
+   "tags": [
+    "매일경제",
+    "MK포토"
    ]
   },
   {
