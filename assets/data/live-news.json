@@ -1,7 +1,7 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-30 02:49",
+ "updated": "2026-12-31 11:21",
  "items": [
   {
    "date": "2026-12-27",
@@ -940,13 +940,19 @@
   {
    "date": "2026-10-02",
    "first": "2026-10-02",
-   "title": "다문화와 평화의 축제, '김포 세계인 큰잔치' 11일 김포아트빌리지...인순이 공연도",
-   "source": "글로벌이코노믹",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSGUyVE9oMFhtQjdqQnJSWDRoaHZYUzNNZGxTSEN3bW9EQXMzZS1FdE5GY2tiTllnU0liWWxCR0dyYUhVRFREenYzM29uMnBYSC1wOTBzTUFBbWV0TG1QNFRWNXVEX2N3dUM3QmxFMVN2Mlkxdmg5a3phUUVRNXlTLTc3UDgtdFNmbm9R?oc=5",
+   "title": "제19회 세계인 큰 잔치, 국가별 입장 및 인순이 등 공연",
+   "source": "씨티21",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54cDdhNmM5aVNybGRpWnVxN3Y4YWhUTDhEYnF6REtQdG5LcW9vSHBMUXRqUTgtalotZjNLRERxVlZ5Wm1FWDRmenpIZEM0Um1FV0lYZkpOWTVrNmx2OGJJRnhyMWt3aFhFNmc?oc=5",
    "type": "공연",
    "auto": true,
-   "count": 4,
+   "count": 5,
    "articles": [
+    {
+     "date": "2026-10-02",
+     "title": "제19회 세계인 큰 잔치, 국가별 입장 및 인순이 등 공연",
+     "source": "씨티21",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54cDdhNmM5aVNybGRpWnVxN3Y4YWhUTDhEYnF6REtQdG5LcW9vSHBMUXRqUTgtalotZjNLRERxVlZ5Wm1FWDRmenpIZEM0Um1FV0lYZkpOWTVrNmx2OGJJRnhyMWt3aFhFNmc?oc=5"
+    },
     {
      "date": "2026-10-02",
      "title": "다문화와 평화의 축제, '김포 세계인 큰잔치' 11일 김포아트빌리지...인순이 공연도",

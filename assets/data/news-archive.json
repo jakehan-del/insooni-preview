@@ -1,7 +1,7 @@
 {
  "note": "모아 둔 기사 전체(기록). 한 번 들어온 것은 지우지 않는다 — 주소(url)마다 한 건. title·source 는 화면용(꼬리표를 덜어 낸 제목·언론사 이름), rawTitle·rawSource 는 수집 당시 원문 표기. date 는 보도일이다(행사일 아님).",
- "updated": "2026-12-30 02:49",
- "count": 206,
+ "updated": "2026-12-31 11:21",
+ "count": 207,
  "items": [
   {
    "date": "2026-12-27",
@@ -1458,6 +1458,19 @@
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSGUyVE9oMFhtQjdqQnJSWDRoaHZYUzNNZGxTSEN3bW9EQXMzZS1FdE5GY2tiTllnU0liWWxCR0dyYUhVRFREenYzM29uMnBYSC1wOTBzTUFBbWV0TG1QNFRWNXVEX2N3dUM3QmxFMVN2Mlkxdmg5a3phUUVRNXlTLTc3UDgtdFNmbm9R?oc=5",
    "type": "공연",
    "auto": true
+  },
+  {
+   "date": "2026-10-02",
+   "title": "제19회 세계인 큰 잔치, 국가별 입장 및 인순이 등 공연",
+   "source": "씨티21",
+   "sourceSite": "https://www.city21.co.kr",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54cDdhNmM5aVNybGRpWnVxN3Y4YWhUTDhEYnF6REtQdG5LcW9vSHBMUXRqUTgtalotZjNLRERxVlZ5Wm1FWDRmenpIZEM0Um1FV0lYZkpOWTVrNmx2OGJJRnhyMWt3aFhFNmc?oc=5",
+   "type": "공연",
+   "auto": true,
+   "rawTitle": "제19회 세계인 큰 잔치, 국가별 입장 및 인순이 등 공연 - 씨티21",
+   "tags": [
+    "씨티21"
+   ]
   },
   {
    "date": "2026-10-02",
