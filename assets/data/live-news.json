@@ -1,7 +1,7 @@
 {
  "note": "인순이 관련 좋은 소식(Google News RSS)을 같은 사건끼리 묶은 화면용 목록. 한 사건 = 한 줄, articles 에 그 사건의 기사 전부. date 는 마지막 보도일, first 는 첫 보도일 — 둘 다 보도일이지 행사일이 아니다. 제목은 원문에서 언론사·코너 꼬리표만 덜어 냈다.",
  "mode": "규칙 기반",
- "updated": "2026-12-31 11:21",
+ "updated": "2027-01-02 20:14",
  "items": [
   {
    "date": "2026-12-27",
@@ -68,7 +68,10 @@
      "date": "2026-12-14",
      "title": "‘40주년’ KBS 연예대상, 신동엽·성시경·나연 티저 공개..인순이·리센느 축하 무대",
      "source": "브레이크뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BblI2TjU4ajdsTUpWc2pFX2dPZHFGQlNHQThfRGJ0c0JDTzlaTkg0emJDZVI3T3pkdXN5YmNyajVVRG5QQ2pv?oc=5"
+     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9BblI2TjU4ajdsTUpWc2pFX2dPZHFGQlNHQThfRGJ0c0JDTzlaTkg0emJDZVI3T3pkdXN5YmNyajVVRG5QQ2pv?oc=5",
+     "alt": [
+      "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hajBabUVHZzZaaGtGdnVpX0tBTnBVME5yUjhLVHc2SDVIWHJQVUd5VnFRRld2OHNWRFhrUW9vcVlwbnJNb196MA?oc=5"
+     ]
     },
     {
      "date": "2026-12-14",
@@ -735,8 +738,9 @@
      "date": "2026-10-20",
      "title": "‘어깨동무 연예인 봉사단’ 인순이·백지영·이은미, 무료 자선콘서트 나선다",
      "source": "뉴스엔",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xckxNcWdoM1pxRl9qU2taWlRTMzE4VHVpT1Rfb21xdTByMHpSRVBfRDI2MzZZeENmaVFJN3k2OVJobzJLSVV2ajBMRzhUWXBMNkI1RzJOd1RlRmlGUkFUVVRmZW5OZXk1?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MOEItRDNnY3p3RVdXTDF6Zm53VEZtQ01Mam8yZ09wTnVYNDQ4Uk5rc0loTzJZYWpyRjUxSFM4d0I5MXg5WXkwWTFJS1AyVUlwVy1STkhUczBVT2RJdmttR2VUQlVwQQ?oc=5",
      "alt": [
+      "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xckxNcWdoM1pxRl9qU2taWlRTMzE4VHVpT1Rfb21xdTByMHpSRVBfRDI2MzZZeENmaVFJN3k2OVJobzJLSVV2ajBMRzhUWXBMNkI1RzJOd1RlRmlGUkFUVVRmZW5OZXk1?oc=5",
       "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pSzFnblhub2tfV3ZORnlBaHB4aC1CTWFCeW1CT3p6Q25MR04yMDU4RWdkczZZXzQ5T1VDZXVIVTM4VEk0Mmk0SFpyT2pFZlY2QUNjN3Mxc0hqcTA3MGtPU3dtVENSZVBXbnNTQUpqUkFna3JSTUNtay1DYw?oc=5"
      ]
     },
